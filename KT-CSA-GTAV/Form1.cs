@@ -22,5 +22,10 @@ namespace KT_CSA_GTAV
          
             Application.Exit();
         }
+
+        private void axWindowsMediaPlayer1_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }
