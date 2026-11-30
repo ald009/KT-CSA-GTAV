@@ -20,6 +20,8 @@ namespace KT_CSA_GTAV
 
             axWindowsMediaPlayer1.URL = videoPath;
             axWindowsMediaPlayer1.uiMode = "none";
+            axWindowsMediaPlayer1.Visible = true;
+            axWindowsMediaPlayer1.Location = new Point(0,0);
             timer1.Start();
         }
 
