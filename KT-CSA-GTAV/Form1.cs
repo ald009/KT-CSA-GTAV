@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -15,7 +16,10 @@ namespace KT_CSA_GTAV
         public Form1()
         {
             InitializeComponent();
-            axWindowsMediaPlayer1.URL = @"C:\Users\CsikAdam\Documents\GitHub\KT-CSA-GTAV\Képek\gta_loading.mp4.mp4";
+            string videoPath = Path.GetFullPath(@"..\..\..\Képek\gta_loading.mp4.mp4");
+
+            axWindowsMediaPlayer1.URL = videoPath;
+            timer1.Start();
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -24,9 +28,26 @@ namespace KT_CSA_GTAV
             Application.Exit();
         }
 
-        private void axWindowsMediaPlayer1_Enter(object sender, EventArgs e)
+        int seconds = 0;
+        private void timer1_Tick(object sender, EventArgs e)
         {
+            
 
+            if (axWindowsMediaPlayer1.playState == WMPLib.WMPPlayState.wmppsPlaying)
+            {
+                if (axWindowsMediaPlayer1.Ctlcontrols.currentPosition >= 92)
+                {
+                    axWindowsMediaPlayer1.close();
+                    axWindowsMediaPlayer1.Visible = false;
+                    timer1.Stop();
+                }
+            }
+        }
+
+        private void axWindowsMediaPlayer1_ClickEvent(object sender, AxWMPLib._WMPOCXEvents_ClickEvent e)
+        {
+            axWindowsMediaPlayer1.close();
+            axWindowsMediaPlayer1.Visible = false;
         }
     }
 }
