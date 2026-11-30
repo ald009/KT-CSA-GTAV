@@ -122,7 +122,6 @@
             this.axWindowsMediaPlayer2.OcxState = ((System.Windows.Forms.AxHost.State)(resources.GetObject("axWindowsMediaPlayer2.OcxState")));
             this.axWindowsMediaPlayer2.Size = new System.Drawing.Size(1002, 671);
             this.axWindowsMediaPlayer2.TabIndex = 1;
-            axWindowsMediaPlayer1.uiMode = "none";
             axWindowsMediaPlayer1.stretchToFit = true;
             axWindowsMediaPlayer1.enableContextMenu = false;
 
