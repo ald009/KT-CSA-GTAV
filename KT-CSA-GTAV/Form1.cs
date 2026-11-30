@@ -15,6 +15,7 @@ namespace KT_CSA_GTAV
         public Form1()
         {
             InitializeComponent();
+            axWindowsMediaPlayer1.URL = @"C:\Users\CsikAdam\Documents\GitHub\KT-CSA-GTAV\Képek\gta_loading.mp4.mp4";
         }
 
         private void button4_Click(object sender, EventArgs e)
