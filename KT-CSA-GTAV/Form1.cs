@@ -19,6 +19,7 @@ namespace KT_CSA_GTAV
             string videoPath = Path.GetFullPath(@"..\..\..\Képek\gta_loading.mp4.mp4");
 
             axWindowsMediaPlayer1.URL = videoPath;
+            axWindowsMediaPlayer1.uiMode = "none";
             timer1.Start();
         }
 
