@@ -37,6 +37,7 @@
             this.button1 = new System.Windows.Forms.Button();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
             this.SuspendLayout();
@@ -48,11 +49,10 @@
             this.panel1.Controls.Add(this.button3);
             this.panel1.Controls.Add(this.button2);
             this.panel1.Controls.Add(this.button1);
-            this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Location = new System.Drawing.Point(-6, 77);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(186, 353);
             this.panel1.TabIndex = 0;
-            this.panel1.Visible = false;
             // 
             // button4
             // 
@@ -64,7 +64,6 @@
             this.button4.TabIndex = 4;
             this.button4.Text = "EXIT";
             this.button4.UseVisualStyleBackColor = false;
-            this.button4.Visible = false;
             this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
             // button3
@@ -77,7 +76,6 @@
             this.button3.TabIndex = 3;
             this.button3.Text = "ITEMS";
             this.button3.UseVisualStyleBackColor = false;
-            this.button3.Visible = false;
             // 
             // button2
             // 
@@ -89,7 +87,6 @@
             this.button2.TabIndex = 2;
             this.button2.Text = "WEAPONS";
             this.button2.UseVisualStyleBackColor = false;
-            this.button2.Visible = false;
             // 
             // button1
             // 
@@ -101,7 +98,6 @@
             this.button1.TabIndex = 1;
             this.button1.Text = "SEARCH";
             this.button1.UseVisualStyleBackColor = false;
-            this.button1.Visible = false;
             // 
             // axWindowsMediaPlayer1
             // 
@@ -119,6 +115,16 @@
             this.timer1.Interval = 1000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
+            // flowLayoutPanel1
+            // 
+            this.flowLayoutPanel1.BackColor = System.Drawing.Color.Transparent;
+            this.flowLayoutPanel1.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.panel_blur_732x529;
+            this.flowLayoutPanel1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(186, 77);
+            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(732, 529);
+            this.flowLayoutPanel1.TabIndex = 2;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -126,6 +132,7 @@
             this.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.background;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1004, 665);
+            this.Controls.Add(this.flowLayoutPanel1);
             this.Controls.Add(this.axWindowsMediaPlayer1);
             this.Controls.Add(this.panel1);
             this.Name = "Form1";
@@ -145,6 +152,7 @@
         private System.Windows.Forms.Button button2;
         private AxWMPLib.AxWindowsMediaPlayer axWindowsMediaPlayer1;
         private System.Windows.Forms.Timer timer1;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
     }
 }
 

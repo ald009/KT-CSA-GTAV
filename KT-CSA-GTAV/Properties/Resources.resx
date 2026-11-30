@@ -121,4 +121,13 @@
   <data name="background" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\background.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="background_blur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\background_blur.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Képernyőkép 2026-11-30 112050" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Képernyőkép 2026-11-30 112050.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="panel_blur_732x529" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\panel_blur_732x529.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>
