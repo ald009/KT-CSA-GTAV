@@ -111,5 +111,11 @@
   <ItemGroup>
     <None Include="Resources\panel_blur_732x529.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Üres, áttetsző fegyverválasztó kerék.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Üres, áttetsző fegyverválasztó kerék1.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

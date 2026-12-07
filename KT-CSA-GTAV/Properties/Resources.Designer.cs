@@ -99,5 +99,25 @@ namespace KT_CSA_GTAV.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Üres__áttetsző_fegyverválasztó_kerék {
+            get {
+                object obj = ResourceManager.GetObject("Üres, áttetsző fegyverválasztó kerék", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Üres__áttetsző_fegyverválasztó_kerék1 {
+            get {
+                object obj = ResourceManager.GetObject("Üres, áttetsző fegyverválasztó kerék1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }
