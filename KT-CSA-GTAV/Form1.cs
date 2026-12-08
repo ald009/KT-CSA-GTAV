@@ -14,6 +14,7 @@ namespace KT_CSA_GTAV
     public partial class Form1 : Form
     {
         int player = 0;
+        int phrases;
         public Form1()
         {
             InitializeComponent();
@@ -26,7 +27,7 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.Location = new Point(0,0);
             timer1.Start();
             int phrases = 1;
-            pictureBox1.Visible = false;
+            pictureBoxWEAPONWHEEL.Visible = false;
           
         }
 
@@ -35,6 +36,8 @@ namespace KT_CSA_GTAV
          
             Application.Exit();
         }
+
+        #region elejevideo
 
         int seconds = 0;
         private void timer1_Tick(object sender, EventArgs e)
@@ -58,11 +61,12 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.Visible = false;
         }
 
+        #endregion elejevideo
+
+        #region playererek
         private void button8_Click(object sender, EventArgs e)
         { 
             player = 1;
-            
-
         }
 
         private void button10_Click(object sender, EventArgs e)
@@ -99,5 +103,88 @@ namespace KT_CSA_GTAV
         {
             player = 8;
         }
-    }
+
+        #endregion playerek
+
+        #region buttonokszelen
+        private void button1MENU_Click(object sender, EventArgs e)
+        {
+            phrases = 1;
+            megjelenites(phrases);
+        }
+
+        private void buttonSTATS_Click(object sender, EventArgs e)
+        {
+            phrases = 2;
+            megjelenites(phrases);
+        }
+
+        private void buttonWEAPONS_Click(object sender, EventArgs e)
+        {
+            phrases = 3;
+            megjelenites(phrases);
+        }
+
+        private void buttonITEMS_Click(object sender, EventArgs e)
+        {
+            phrases = 4;
+            megjelenites(phrases);
+        }
+
+        #endregion
+
+        private void megjelenites(int phrase)
+        {
+            if (phrase == 1)
+            {
+                button8.Visible = true;
+                button10.Visible = true;
+                button5.Visible = true;
+                button6.Visible = true;
+                button7.Visible = true;
+                button9.Visible = true;
+                button12.Visible = true;
+                button13.Visible = true;
+
+            }
+            else
+            {
+                button8.Visible = false;
+                button10.Visible = false;
+                button5.Visible = false;
+                button6.Visible = false;
+                button7.Visible = false;
+                button9.Visible = false;
+                button12.Visible = false;
+                button13.Visible = false;
+            }
+
+            if (phrase == 2)
+            {
+                // Handle STATS phrase
+            }
+            else
+            {
+                // Handle other phrases
+            }
+
+            if (phrase == 3)
+            {
+                pictureBoxWEAPONWHEEL.Visible = true;
+            }
+            else
+            {
+                pictureBoxWEAPONWHEEL.Visible = false;
+            }
+
+            if (phrase == 4)
+            {
+                // Handle ITEMS phrase
+            }
+            else
+            {
+                // Handle other phrases
+            }
+
+        }
 }

@@ -31,11 +31,11 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.panel1 = new System.Windows.Forms.Panel();
-            this.button11 = new System.Windows.Forms.Button();
+            this.buttonMENU = new System.Windows.Forms.Button();
             this.button4 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
+            this.buttonITEMS = new System.Windows.Forms.Button();
+            this.buttonWEAPONS = new System.Windows.Forms.Button();
+            this.buttonSTATS = new System.Windows.Forms.Button();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel2 = new System.Windows.Forms.Panel();
             this.button13 = new System.Windows.Forms.Button();
@@ -46,37 +46,38 @@
             this.button5 = new System.Windows.Forms.Button();
             this.button10 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureBoxWEAPONWHEEL = new System.Windows.Forms.PictureBox();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWEAPONWHEEL)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(101)))), ((int)(((byte)(194)))));
-            this.panel1.Controls.Add(this.button11);
+            this.panel1.Controls.Add(this.buttonMENU);
             this.panel1.Controls.Add(this.button4);
-            this.panel1.Controls.Add(this.button3);
-            this.panel1.Controls.Add(this.button2);
-            this.panel1.Controls.Add(this.button1);
+            this.panel1.Controls.Add(this.buttonITEMS);
+            this.panel1.Controls.Add(this.buttonWEAPONS);
+            this.panel1.Controls.Add(this.buttonSTATS);
             this.panel1.Location = new System.Drawing.Point(-6, 77);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(186, 353);
             this.panel1.TabIndex = 0;
             // 
-            // button11
+            // buttonMENU
             // 
-            this.button11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
-            this.button11.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button11.Location = new System.Drawing.Point(6, 9);
-            this.button11.Name = "button11";
-            this.button11.Size = new System.Drawing.Size(180, 62);
-            this.button11.TabIndex = 5;
-            this.button11.Text = "MENU";
-            this.button11.UseVisualStyleBackColor = false;
+            this.buttonMENU.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
+            this.buttonMENU.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonMENU.Location = new System.Drawing.Point(6, 9);
+            this.buttonMENU.Name = "buttonMENU";
+            this.buttonMENU.Size = new System.Drawing.Size(180, 62);
+            this.buttonMENU.TabIndex = 5;
+            this.buttonMENU.Text = "MENU";
+            this.buttonMENU.UseVisualStyleBackColor = false;
+            this.buttonMENU.Click += new System.EventHandler(this.button1MENU_Click);
             // 
             // button4
             // 
@@ -90,38 +91,41 @@
             this.button4.UseVisualStyleBackColor = false;
             this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
-            // button3
+            // buttonITEMS
             // 
-            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
-            this.button3.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(6, 213);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(180, 62);
-            this.button3.TabIndex = 3;
-            this.button3.Text = "ITEMS";
-            this.button3.UseVisualStyleBackColor = false;
+            this.buttonITEMS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
+            this.buttonITEMS.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonITEMS.Location = new System.Drawing.Point(6, 213);
+            this.buttonITEMS.Name = "buttonITEMS";
+            this.buttonITEMS.Size = new System.Drawing.Size(180, 62);
+            this.buttonITEMS.TabIndex = 3;
+            this.buttonITEMS.Text = "ITEMS";
+            this.buttonITEMS.UseVisualStyleBackColor = false;
+            this.buttonITEMS.Click += new System.EventHandler(this.buttonITEMS_Click);
             // 
-            // button2
+            // buttonWEAPONS
             // 
-            this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
-            this.button2.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(6, 145);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(180, 62);
-            this.button2.TabIndex = 2;
-            this.button2.Text = "WEAPONS";
-            this.button2.UseVisualStyleBackColor = false;
+            this.buttonWEAPONS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
+            this.buttonWEAPONS.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonWEAPONS.Location = new System.Drawing.Point(6, 145);
+            this.buttonWEAPONS.Name = "buttonWEAPONS";
+            this.buttonWEAPONS.Size = new System.Drawing.Size(180, 62);
+            this.buttonWEAPONS.TabIndex = 2;
+            this.buttonWEAPONS.Text = "WEAPONS";
+            this.buttonWEAPONS.UseVisualStyleBackColor = false;
+            this.buttonWEAPONS.Click += new System.EventHandler(this.buttonWEAPONS_Click);
             // 
-            // button1
+            // buttonSTATS
             // 
-            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
-            this.button1.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(6, 77);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(180, 62);
-            this.button1.TabIndex = 1;
-            this.button1.Text = "STATS";
-            this.button1.UseVisualStyleBackColor = false;
+            this.buttonSTATS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(191)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
+            this.buttonSTATS.Font = new System.Drawing.Font("Lucida Sans Unicode", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonSTATS.Location = new System.Drawing.Point(6, 77);
+            this.buttonSTATS.Name = "buttonSTATS";
+            this.buttonSTATS.Size = new System.Drawing.Size(180, 62);
+            this.buttonSTATS.TabIndex = 1;
+            this.buttonSTATS.Text = "STATS";
+            this.buttonSTATS.UseVisualStyleBackColor = false;
+            this.buttonSTATS.Click += new System.EventHandler(this.buttonSTATS_Click);
             // 
             // timer1
             // 
@@ -139,7 +143,7 @@
             this.panel2.Controls.Add(this.button5);
             this.panel2.Controls.Add(this.button10);
             this.panel2.Controls.Add(this.button8);
-            this.panel2.Controls.Add(this.pictureBox1);
+            this.panel2.Controls.Add(this.pictureBoxWEAPONWHEEL);
             this.panel2.Location = new System.Drawing.Point(199, 77);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(732, 529);
@@ -249,16 +253,16 @@
             this.button8.UseVisualStyleBackColor = false;
             this.button8.Click += new System.EventHandler(this.button8_Click);
             // 
-            // pictureBox1
+            // pictureBoxWEAPONWHEEL
             // 
-            this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox1.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.Üres__áttetsző_fegyverválasztó_kerék1;
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox1.Location = new System.Drawing.Point(95, 0);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(518, 492);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
+            this.pictureBoxWEAPONWHEEL.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBoxWEAPONWHEEL.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.Üres__áttetsző_fegyverválasztó_kerék1;
+            this.pictureBoxWEAPONWHEEL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBoxWEAPONWHEEL.Location = new System.Drawing.Point(95, 0);
+            this.pictureBoxWEAPONWHEEL.Name = "pictureBoxWEAPONWHEEL";
+            this.pictureBoxWEAPONWHEEL.Size = new System.Drawing.Size(518, 492);
+            this.pictureBoxWEAPONWHEEL.TabIndex = 0;
+            this.pictureBoxWEAPONWHEEL.TabStop = false;
             // 
             // axWindowsMediaPlayer1
             // 
@@ -285,7 +289,7 @@
             this.Text = "Form1";
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWEAPONWHEEL)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
             this.ResumeLayout(false);
 
@@ -294,17 +298,17 @@
         #endregion
 
         private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button buttonSTATS;
         private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button buttonITEMS;
+        private System.Windows.Forms.Button buttonWEAPONS;
         private AxWMPLib.AxWindowsMediaPlayer axWindowsMediaPlayer1;
         private System.Windows.Forms.Timer timer1;
         private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.PictureBox pictureBoxWEAPONWHEEL;
         private System.Windows.Forms.Button button10;
         private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button11;
+        private System.Windows.Forms.Button buttonMENU;
         private System.Windows.Forms.Button button13;
         private System.Windows.Forms.Button button12;
         private System.Windows.Forms.Button button9;
