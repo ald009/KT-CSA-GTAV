@@ -13,6 +13,7 @@ namespace KT_CSA_GTAV
 {
     public partial class Form1 : Form
     {
+        int player = 0;
         public Form1()
         {
             InitializeComponent();
@@ -26,6 +27,7 @@ namespace KT_CSA_GTAV
             timer1.Start();
             int phrases = 1;
             pictureBox1.Visible = false;
+          
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -55,8 +57,47 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.close();
             axWindowsMediaPlayer1.Visible = false;
         }
-        
-      
-        
+
+        private void button8_Click(object sender, EventArgs e)
+        { 
+            player = 1;
+            
+
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            player = 2;
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            player = 3;
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            player = 4;
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            player = 5;
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+            player = 6;
+        }
+
+        private void button12_Click(object sender, EventArgs e)
+        {
+            player = 7;
+        }
+
+        private void button13_Click(object sender, EventArgs e)
+        {
+            player = 8;
+        }
     }
 }
