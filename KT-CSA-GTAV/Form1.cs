@@ -24,6 +24,8 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.BringToFront();
             axWindowsMediaPlayer1.Location = new Point(0,0);
             timer1.Start();
+            int phrases = 1;
+            pictureBox1.Visible = false;
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -53,5 +55,8 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.close();
             axWindowsMediaPlayer1.Visible = false;
         }
+        
+      
+        
     }
 }

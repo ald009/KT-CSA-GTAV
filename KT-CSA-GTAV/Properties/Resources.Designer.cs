@@ -83,6 +83,56 @@ namespace KT_CSA_GTAV.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap dave {
+            get {
+                object obj = ResourceManager.GetObject("dave", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap dave_gta_v_card {
+            get {
+                object obj = ResourceManager.GetObject("dave_gta_v_card", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap dave_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("dave_gta_v_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap franklin {
+            get {
+                object obj = ResourceManager.GetObject("franklin", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap franklin_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("franklin_gta_v_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Képernyőkép_2026_11_30_112050 {
             get {
                 object obj = ResourceManager.GetObject("Képernyőkép 2026-11-30 112050", resourceCulture);
@@ -93,9 +143,99 @@ namespace KT_CSA_GTAV.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap lamar {
+            get {
+                object obj = ResourceManager.GetObject("lamar", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap lamar_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("lamar_gta_v_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap michael_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("michael_gta_v_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap panel_blur_732x529 {
             get {
                 object obj = ResourceManager.GetObject("panel_blur_732x529", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap simeon_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("simeon_gta_v_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap tonya_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("tonya_gta_v_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap trevor_gta_v_366x489_transparent {
+            get {
+                object obj = ResourceManager.GetObject("trevor_gta_v_366x489_transparent", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Trevor_GTA_V_matrica__1_ {
+            get {
+                object obj = ResourceManager.GetObject("Trevor GTA V matrica (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Trevor_GTA_V_matricás_embléma {
+            get {
+                object obj = ResourceManager.GetObject("Trevor GTA V matricás embléma", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap trevor_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("trevor_gta_v_transparent", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -116,6 +256,26 @@ namespace KT_CSA_GTAV.Properties {
         internal static System.Drawing.Bitmap Üres__áttetsző_fegyverválasztó_kerék1 {
             get {
                 object obj = ResourceManager.GetObject("Üres, áttetsző fegyverválasztó kerék1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Wade_GTA_V_matrica_tetkókkal {
+            get {
+                object obj = ResourceManager.GetObject("Wade GTA V matrica tetkókkal", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap wade_gta_v_transparent {
+            get {
+                object obj = ResourceManager.GetObject("wade_gta_v_transparent", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

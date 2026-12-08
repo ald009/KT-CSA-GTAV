@@ -117,5 +117,53 @@
   <ItemGroup>
     <None Include="Resources\Üres, áttetsző fegyverválasztó kerék1.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\franklin.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lamar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dave.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dave_gta_v_card.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dave_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\franklin_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lamar_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\michael_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\simeon_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tonya_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trevor_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wade_gta_v_transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Trevor GTA V matricás embléma.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Trevor GTA V matrica %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Wade GTA V matrica tetkókkal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trevor_gta_v_366x489_transparent.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
