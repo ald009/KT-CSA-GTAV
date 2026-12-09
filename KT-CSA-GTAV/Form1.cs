@@ -3,8 +3,10 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Text;
 using System.IO;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -15,6 +17,11 @@ namespace KT_CSA_GTAV
     {
         int player = 0;
         int phrases;
+
+        readonly PrivateFontCollection customFonts = new PrivateFontCollection();
+
+        readonly Font font1;
+        readonly Font font2;
         public Form1()
         {
             InitializeComponent();
@@ -26,12 +33,29 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.BringToFront();
             axWindowsMediaPlayer1.Location = new Point(0,0);
             timer1.Start();
+
+            string fontPath1 = Path.GetFullPath(@"..\..\..\Fonts\ChaletLondonNineteenSixty.ttf");
+            string fontPath2 = Path.GetFullPath(@"..\..\..\Fonts\Pricedown Bl.otf");
+
+            customFonts.AddFontFile(fontPath1);
+            customFonts.AddFontFile(fontPath2);
+           
+            font1 = new Font(customFonts.Families[0], 20, FontStyle.Regular);
+            font2 = new Font(customFonts.Families[1], 20, FontStyle.Regular);
+
+            buttonMENU.Font = font2;
+            buttonSTATS.Font = font2;
+            buttonWEAPONS.Font = font2;
+            buttonITEMS.Font = font2;
+            buttonEXIT.Font = font2;
+
             phrases = 1;
+
             pictureBoxWEAPONWHEEL.Visible = false;
           
         }
 
-        private void button4_Click(object sender, EventArgs e)
+        private void buttonEXIT_Click(object sender, EventArgs e)
         {
          
             Application.Exit();
@@ -65,43 +89,66 @@ namespace KT_CSA_GTAV
 
         #region playererek
         private void button8_Click(object sender, EventArgs e)
-        { 
-            player = 1;
+        {
+            playervalaszt(1);
+
         }
 
         private void button10_Click(object sender, EventArgs e)
         {
-            player = 2;
+            playervalaszt(2);
         }
 
         private void button5_Click(object sender, EventArgs e)
         {
-            player = 3;
+            playervalaszt(3);
         }
 
         private void button6_Click(object sender, EventArgs e)
         {
-            player = 4;
+            playervalaszt(4);
         }
 
         private void button7_Click(object sender, EventArgs e)
         {
-            player = 5;
+            playervalaszt(5);
         }
 
         private void button9_Click(object sender, EventArgs e)
         {
-            player = 6;
+            playervalaszt(6);
         }
 
         private void button12_Click(object sender, EventArgs e)
         {
-            player = 7;
+            playervalaszt(7);
         }
 
         private void button13_Click(object sender, EventArgs e)
         {
-            player = 8;
+            playervalaszt(8);
+        }
+
+        
+        private void playervalaszt(int act)
+        {
+            player = act;
+
+            Button[] buttons = panel2.Controls.OfType<Button>().Reverse().ToList().ToArray();
+
+            for (int i = 1; i <= 8; i++)
+            {
+                if (i == act)
+                {
+                    buttons[i - 1].BackColor = Color.PaleVioletRed;
+                    
+                }
+                else
+                {
+                    buttons[i - 1].BackColor = Color.Transparent;
+                }
+            }
+
         }
 
         #endregion playerek
