@@ -26,7 +26,7 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.BringToFront();
             axWindowsMediaPlayer1.Location = new Point(0,0);
             timer1.Start();
-            int phrases = 1;
+            phrases = 1;
             pictureBoxWEAPONWHEEL.Visible = false;
           
         }
@@ -39,7 +39,7 @@ namespace KT_CSA_GTAV
 
         #region elejevideo
 
-        int seconds = 0;
+        
         private void timer1_Tick(object sender, EventArgs e)
         {
             
@@ -117,6 +117,8 @@ namespace KT_CSA_GTAV
         {
             phrases = 2;
             megjelenites(phrases);
+            stats(player);
+
         }
 
         private void buttonWEAPONS_Click(object sender, EventArgs e)
@@ -132,6 +134,7 @@ namespace KT_CSA_GTAV
         }
 
         #endregion
+
 
         private void megjelenites(int phrase)
         {
@@ -187,4 +190,17 @@ namespace KT_CSA_GTAV
             }
 
         }
+
+        private void stats(int player)
+        {
+
+
+        }
+
+    }
+
 }
+
+
+
+
