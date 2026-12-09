@@ -23,6 +23,40 @@ namespace KT_CSA_GTAV
         readonly Font font1;
         readonly Font font2;
         readonly Font fontlevel;
+
+        bool nincsadat;
+
+        List <string> nevek = new List<string>(8) { "Dave", "Franklin", "Lamar", "Michael", "Simeon", "Tonya", "Trevor", "Wade" };
+
+        public class adatok
+        {
+            public int level { get; set; }
+            public int kd { get; set; }
+            public int stamina { get; set; }
+            public int strength { get; set; }
+            public int shooting { get; set; }
+            public int stealth { get; set; }
+            public int flying { get; set; }
+            public int driving { get; set; }
+            public int mentalstate { get; set; }
+
+            public string name { get; set; }
+
+            public adatok(int level, int kd, int stamina, int strength,
+                int shooting, int stealth, int flying, int driving, int mentalstate, string name)
+            {
+                this.level = level;
+                this.kd = kd;
+                this.stamina = stamina;
+                this.strength = strength;
+                this.shooting = shooting;
+                this.stealth = stealth;
+                this.flying = flying;
+                this.driving = driving;
+                this.mentalstate = mentalstate;
+                this.name = name;
+            }
+        }
         public Form1()
         {
             InitializeComponent();
@@ -68,6 +102,8 @@ namespace KT_CSA_GTAV
 
             pictureBoxWEAPONWHEEL.Visible = false;
             panelstat.Visible = false;
+
+            nincsadat = true;
 
         }
 
@@ -180,22 +216,47 @@ namespace KT_CSA_GTAV
 
         private void buttonSTATS_Click(object sender, EventArgs e)
         {
-            phrases = 2;
-            megjelenites(phrases);
-            stats(player);
+            if (player > 0)
+            {
+                phrases = 2;
+                megjelenites(phrases);
+                stats(player);
+            }
+
+            if (nincsadat)
+            {
+                nincsadat = false;
+                feltoltes();
+            }
 
         }
 
         private void buttonWEAPONS_Click(object sender, EventArgs e)
         {
-            phrases = 3;
-            megjelenites(phrases);
+            if (player > 0)
+            {
+                phrases = 3;
+                megjelenites(phrases);
+            }
+            if (nincsadat)
+            {
+                nincsadat = false;
+                feltoltes();
+            }
         }
 
         private void buttonITEMS_Click(object sender, EventArgs e)
         {
-            phrases = 4;
-            megjelenites(phrases);
+            if (player > 0)
+            {
+                phrases = 4;
+                megjelenites(phrases);
+            }
+            if (nincsadat)
+            {
+                nincsadat = false;
+                feltoltes();
+            }
         }
 
         #endregion
@@ -260,9 +321,29 @@ namespace KT_CSA_GTAV
 
         }
 
+
+        List<adatok> epsteinlist = new List<adatok>(8);
+
+        Random rnd = new Random();
+        private void feltoltes() // realisztikusra csinaljam meg: level legyen egy meghatarozo valtozo pl.: rnd.Next(1, lvl/10)|||| nehol (pl a driving) legyen rnd.Next(lvl/10, 51)
+        {
+            for (int i = 1; i <= 8; i++)
+            {
+                epsteinlist.Insert(i - 1, new adatok(rnd.Next(1, 500), rnd.Next(1, 30), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), nevek[i - 1]));
+            }
+        }
+
+        List<string> f1 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
+        List<string> f2 = new List<string>(5) { "Untrained", "Spray-and-Pray", "Police Training", "Military Training", "Dead-Eye" };
+        List<string> f3 = new List<string>(5) { "Fragile", "Weak", "Average", "Tough", "Bodybuilder" };
+        List<string> f4 = new List<string>(5) { "Clumsy", "Loud", "Sneaky", "Hunter", "Ninja" };
+        List<string> f5 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" }; // befejezni https://gta.fandom.com/wiki/Statistics_in_GTA_Online
+        List<string> f6 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
+        List<string> f7 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
         private void stats(int player)
         {
-
+            labellevel.Text = epsteinlist[player - 1].level.ToString(); // elobb error volt de nemtom mi valtozott
+            labelkd.Text = (epsteinlist[player - 1].kd / 10).ToString("0.0"); //itt valamiert 2,4 nem 2.4
 
         }
 
