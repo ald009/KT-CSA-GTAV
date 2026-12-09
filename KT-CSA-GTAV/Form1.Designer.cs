@@ -38,6 +38,11 @@
             this.buttonSTATS = new System.Windows.Forms.Button();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel2 = new System.Windows.Forms.Panel();
+            this.panelstat = new System.Windows.Forms.Panel();
+            this.s1 = new System.Windows.Forms.PictureBox();
+            this.labelkd = new System.Windows.Forms.Label();
+            this.labellevel = new System.Windows.Forms.Label();
+            this.pictureBoxWEAPONWHEEL = new System.Windows.Forms.PictureBox();
             this.button13 = new System.Windows.Forms.Button();
             this.button12 = new System.Windows.Forms.Button();
             this.button9 = new System.Windows.Forms.Button();
@@ -46,17 +51,37 @@
             this.button5 = new System.Windows.Forms.Button();
             this.button10 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
-            this.pictureBoxWEAPONWHEEL = new System.Windows.Forms.PictureBox();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
+            this.d1 = new System.Windows.Forms.Label();
+            this.s2 = new System.Windows.Forms.PictureBox();
+            this.d2 = new System.Windows.Forms.Label();
+            this.s3 = new System.Windows.Forms.PictureBox();
+            this.d3 = new System.Windows.Forms.Label();
+            this.s4 = new System.Windows.Forms.PictureBox();
+            this.s5 = new System.Windows.Forms.PictureBox();
+            this.s6 = new System.Windows.Forms.PictureBox();
+            this.d4 = new System.Windows.Forms.Label();
+            this.d5 = new System.Windows.Forms.Label();
+            this.d6 = new System.Windows.Forms.Label();
+            this.s7 = new System.Windows.Forms.PictureBox();
+            this.d7 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.panelstat.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.s1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWEAPONWHEEL)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s6)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s7)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(101)))), ((int)(((byte)(194)))));
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(101)))), ((int)(((byte)(204)))));
             this.panel1.Controls.Add(this.buttonMENU);
             this.panel1.Controls.Add(this.buttonEXIT);
             this.panel1.Controls.Add(this.buttonITEMS);
@@ -171,6 +196,8 @@
             // 
             this.panel2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.panel2.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.panel_blur_732x529;
+            this.panel2.Controls.Add(this.panelstat);
+            this.panel2.Controls.Add(this.pictureBoxWEAPONWHEEL);
             this.panel2.Controls.Add(this.button13);
             this.panel2.Controls.Add(this.button12);
             this.panel2.Controls.Add(this.button9);
@@ -179,20 +206,89 @@
             this.panel2.Controls.Add(this.button5);
             this.panel2.Controls.Add(this.button10);
             this.panel2.Controls.Add(this.button8);
-            this.panel2.Controls.Add(this.pictureBoxWEAPONWHEEL);
             this.panel2.ImeMode = System.Windows.Forms.ImeMode.Off;
             this.panel2.Location = new System.Drawing.Point(199, 77);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(732, 529);
             this.panel2.TabIndex = 3;
             // 
+            // panelstat
+            // 
+            this.panelstat.BackColor = System.Drawing.Color.Transparent;
+            this.panelstat.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.stat;
+            this.panelstat.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.panelstat.Controls.Add(this.d7);
+            this.panelstat.Controls.Add(this.d6);
+            this.panelstat.Controls.Add(this.d3);
+            this.panelstat.Controls.Add(this.d5);
+            this.panelstat.Controls.Add(this.d2);
+            this.panelstat.Controls.Add(this.d4);
+            this.panelstat.Controls.Add(this.d1);
+            this.panelstat.Controls.Add(this.s7);
+            this.panelstat.Controls.Add(this.s6);
+            this.panelstat.Controls.Add(this.s3);
+            this.panelstat.Controls.Add(this.s5);
+            this.panelstat.Controls.Add(this.s2);
+            this.panelstat.Controls.Add(this.s4);
+            this.panelstat.Controls.Add(this.s1);
+            this.panelstat.Controls.Add(this.labelkd);
+            this.panelstat.Controls.Add(this.labellevel);
+            this.panelstat.Location = new System.Drawing.Point(303, 35);
+            this.panelstat.Name = "panelstat";
+            this.panelstat.Size = new System.Drawing.Size(426, 494);
+            this.panelstat.TabIndex = 14;
+            // 
+            // s1
+            // 
+            this.s1.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s1.Location = new System.Drawing.Point(6, 148);
+            this.s1.Name = "s1";
+            this.s1.Size = new System.Drawing.Size(415, 24);
+            this.s1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s1.TabIndex = 16;
+            this.s1.TabStop = false;
+            // 
+            // labelkd
+            // 
+            this.labelkd.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.labelkd.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.labelkd.Location = new System.Drawing.Point(289, 12);
+            this.labelkd.Name = "labelkd";
+            this.labelkd.Size = new System.Drawing.Size(66, 36);
+            this.labelkd.TabIndex = 15;
+            this.labelkd.Text = "1.2";
+            // 
+            // labellevel
+            // 
+            this.labellevel.Font = new System.Drawing.Font("Microsoft Sans Serif", 44F);
+            this.labellevel.ForeColor = System.Drawing.Color.White;
+            this.labellevel.Location = new System.Drawing.Point(-10, 11);
+            this.labellevel.Name = "labellevel";
+            this.labellevel.Size = new System.Drawing.Size(163, 94);
+            this.labellevel.TabIndex = 14;
+            this.labellevel.Text = "888";
+            this.labellevel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // pictureBoxWEAPONWHEEL
+            // 
+            this.pictureBoxWEAPONWHEEL.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBoxWEAPONWHEEL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBoxWEAPONWHEEL.Image = global::KT_CSA_GTAV.Properties.Resources.wheel;
+            this.pictureBoxWEAPONWHEEL.Location = new System.Drawing.Point(211, 9);
+            this.pictureBoxWEAPONWHEEL.Name = "pictureBoxWEAPONWHEEL";
+            this.pictureBoxWEAPONWHEEL.Size = new System.Drawing.Size(518, 492);
+            this.pictureBoxWEAPONWHEEL.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxWEAPONWHEEL.TabIndex = 0;
+            this.pictureBoxWEAPONWHEEL.TabStop = false;
+            // 
             // button13
             // 
             this.button13.BackColor = System.Drawing.Color.Transparent;
             this.button13.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.Wade_GTA_V_matrica_tetkókkal;
             this.button13.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button13.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button13.FlatAppearance.BorderSize = 0;
-            this.button13.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button13.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button13.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button13.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button13.Location = new System.Drawing.Point(540, 254);
@@ -208,8 +304,9 @@
             this.button12.BackColor = System.Drawing.Color.Transparent;
             this.button12.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.trevor_gta_v_366x489_transparent;
             this.button12.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button12.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button12.FlatAppearance.BorderSize = 0;
-            this.button12.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button12.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button12.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button12.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button12.Location = new System.Drawing.Point(366, 254);
@@ -225,8 +322,9 @@
             this.button9.BackColor = System.Drawing.Color.Transparent;
             this.button9.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.tonya_gta_v_transparent;
             this.button9.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button9.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button9.FlatAppearance.BorderSize = 0;
-            this.button9.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button9.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button9.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button9.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button9.Location = new System.Drawing.Point(192, 254);
@@ -242,8 +340,9 @@
             this.button7.BackColor = System.Drawing.Color.Transparent;
             this.button7.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.simeon_gta_v_transparent;
             this.button7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button7.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button7.FlatAppearance.BorderSize = 0;
-            this.button7.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button7.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button7.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button7.Location = new System.Drawing.Point(18, 254);
@@ -259,8 +358,9 @@
             this.button6.BackColor = System.Drawing.Color.Transparent;
             this.button6.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.michael_gta_v_transparent;
             this.button6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button6.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button6.FlatAppearance.BorderSize = 0;
-            this.button6.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button6.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button6.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button6.Location = new System.Drawing.Point(540, 18);
@@ -276,8 +376,9 @@
             this.button5.BackColor = System.Drawing.Color.Transparent;
             this.button5.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.lamar_gta_v_transparent;
             this.button5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button5.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button5.FlatAppearance.BorderSize = 0;
-            this.button5.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button5.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button5.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button5.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button5.Location = new System.Drawing.Point(366, 18);
@@ -293,8 +394,9 @@
             this.button10.BackColor = System.Drawing.Color.Transparent;
             this.button10.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.franklin_gta_v_transparent;
             this.button10.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button10.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button10.FlatAppearance.BorderSize = 0;
-            this.button10.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button10.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button10.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button10.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button10.Location = new System.Drawing.Point(192, 18);
@@ -310,8 +412,9 @@
             this.button8.BackColor = System.Drawing.Color.Transparent;
             this.button8.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.dave_gta_v_transparent;
             this.button8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.button8.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.button8.FlatAppearance.BorderSize = 0;
-            this.button8.FlatAppearance.MouseDownBackColor = System.Drawing.Color.PaleVioletRed;
+            this.button8.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gainsboro;
             this.button8.FlatAppearance.MouseOverBackColor = System.Drawing.Color.LavenderBlush;
             this.button8.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button8.Location = new System.Drawing.Point(22, 18);
@@ -321,17 +424,6 @@
             this.button8.Tag = "";
             this.button8.UseVisualStyleBackColor = false;
             this.button8.Click += new System.EventHandler(this.button8_Click);
-            // 
-            // pictureBoxWEAPONWHEEL
-            // 
-            this.pictureBoxWEAPONWHEEL.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBoxWEAPONWHEEL.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.Üres__áttetsző_fegyverválasztó_kerék1;
-            this.pictureBoxWEAPONWHEEL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBoxWEAPONWHEEL.Location = new System.Drawing.Point(95, 0);
-            this.pictureBoxWEAPONWHEEL.Name = "pictureBoxWEAPONWHEEL";
-            this.pictureBoxWEAPONWHEEL.Size = new System.Drawing.Size(518, 492);
-            this.pictureBoxWEAPONWHEEL.TabIndex = 0;
-            this.pictureBoxWEAPONWHEEL.TabStop = false;
             // 
             // axWindowsMediaPlayer1
             // 
@@ -344,6 +436,143 @@
             this.axWindowsMediaPlayer1.Visible = false;
             this.axWindowsMediaPlayer1.ClickEvent += new AxWMPLib._WMPOCXEvents_ClickEventHandler(this.axWindowsMediaPlayer1_ClickEvent);
             // 
+            // d1
+            // 
+            this.d1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d1.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d1.Location = new System.Drawing.Point(225, 124);
+            this.d1.Name = "d1";
+            this.d1.Size = new System.Drawing.Size(201, 30);
+            this.d1.TabIndex = 17;
+            this.d1.Text = "Professional";
+            this.d1.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // s2
+            // 
+            this.s2.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s2.Location = new System.Drawing.Point(6, 191);
+            this.s2.Name = "s2";
+            this.s2.Size = new System.Drawing.Size(415, 24);
+            this.s2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s2.TabIndex = 16;
+            this.s2.TabStop = false;
+            // 
+            // d2
+            // 
+            this.d2.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d2.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d2.Location = new System.Drawing.Point(225, 167);
+            this.d2.Name = "d2";
+            this.d2.Size = new System.Drawing.Size(201, 29);
+            this.d2.TabIndex = 17;
+            this.d2.Text = "Professional";
+            this.d2.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // s3
+            // 
+            this.s3.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s3.Location = new System.Drawing.Point(6, 233);
+            this.s3.Name = "s3";
+            this.s3.Size = new System.Drawing.Size(415, 24);
+            this.s3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s3.TabIndex = 16;
+            this.s3.TabStop = false;
+            // 
+            // d3
+            // 
+            this.d3.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d3.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d3.Location = new System.Drawing.Point(225, 209);
+            this.d3.Name = "d3";
+            this.d3.Size = new System.Drawing.Size(201, 29);
+            this.d3.TabIndex = 17;
+            this.d3.Text = "Professional";
+            this.d3.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // s4
+            // 
+            this.s4.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s4.Location = new System.Drawing.Point(6, 274);
+            this.s4.Name = "s4";
+            this.s4.Size = new System.Drawing.Size(415, 24);
+            this.s4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s4.TabIndex = 16;
+            this.s4.TabStop = false;
+            // 
+            // s5
+            // 
+            this.s5.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s5.Location = new System.Drawing.Point(6, 315);
+            this.s5.Name = "s5";
+            this.s5.Size = new System.Drawing.Size(415, 24);
+            this.s5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s5.TabIndex = 16;
+            this.s5.TabStop = false;
+            // 
+            // s6
+            // 
+            this.s6.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s6.Location = new System.Drawing.Point(6, 356);
+            this.s6.Name = "s6";
+            this.s6.Size = new System.Drawing.Size(415, 24);
+            this.s6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s6.TabIndex = 16;
+            this.s6.TabStop = false;
+            // 
+            // d4
+            // 
+            this.d4.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d4.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d4.Location = new System.Drawing.Point(225, 250);
+            this.d4.Name = "d4";
+            this.d4.Size = new System.Drawing.Size(201, 29);
+            this.d4.TabIndex = 17;
+            this.d4.Text = "Professional";
+            this.d4.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d5
+            // 
+            this.d5.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d5.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d5.Location = new System.Drawing.Point(225, 291);
+            this.d5.Name = "d5";
+            this.d5.Size = new System.Drawing.Size(201, 29);
+            this.d5.TabIndex = 17;
+            this.d5.Text = "Professional";
+            this.d5.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d6
+            // 
+            this.d6.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d6.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d6.Location = new System.Drawing.Point(225, 332);
+            this.d6.Name = "d6";
+            this.d6.Size = new System.Drawing.Size(201, 29);
+            this.d6.TabIndex = 17;
+            this.d6.Text = "Professional";
+            this.d6.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // s7
+            // 
+            this.s7.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s7.Location = new System.Drawing.Point(6, 398);
+            this.s7.Name = "s7";
+            this.s7.Size = new System.Drawing.Size(415, 24);
+            this.s7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s7.TabIndex = 16;
+            this.s7.TabStop = false;
+            // 
+            // d7
+            // 
+            this.d7.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d7.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d7.Location = new System.Drawing.Point(225, 374);
+            this.d7.Name = "d7";
+            this.d7.Size = new System.Drawing.Size(201, 29);
+            this.d7.TabIndex = 17;
+            this.d7.Text = "Professional";
+            this.d7.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -354,12 +583,23 @@
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.axWindowsMediaPlayer1);
             this.Controls.Add(this.panel1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
             this.Name = "Form1";
+            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
             this.Text = "Form1";
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
+            this.panelstat.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.s1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWEAPONWHEEL)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s6)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s7)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -384,6 +624,23 @@
         private System.Windows.Forms.Button button7;
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Panel panelstat;
+        private System.Windows.Forms.Label labellevel;
+        private System.Windows.Forms.Label labelkd;
+        private System.Windows.Forms.PictureBox s1;
+        private System.Windows.Forms.Label d6;
+        private System.Windows.Forms.Label d3;
+        private System.Windows.Forms.Label d5;
+        private System.Windows.Forms.Label d2;
+        private System.Windows.Forms.Label d4;
+        private System.Windows.Forms.Label d1;
+        private System.Windows.Forms.PictureBox s6;
+        private System.Windows.Forms.PictureBox s3;
+        private System.Windows.Forms.PictureBox s5;
+        private System.Windows.Forms.PictureBox s2;
+        private System.Windows.Forms.PictureBox s4;
+        private System.Windows.Forms.Label d7;
+        private System.Windows.Forms.PictureBox s7;
     }
 }
 

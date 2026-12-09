@@ -124,11 +124,11 @@
   <data name="michael_gta_v_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\michael_gta_v_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="lamar_gta_v_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\lamar_gta_v_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="stat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\stat.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Képernyőkép 2026-11-30 112050" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Képernyőkép 2026-11-30 112050.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="panel_blur_732x529" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\panel_blur_732x529.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Trevor GTA V matrica (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Trevor GTA V matrica (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -154,8 +154,8 @@
   <data name="franklin_gta_v_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\franklin_gta_v_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="dave_gta_v_card" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\dave_gta_v_card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="lamar_gta_v_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\lamar_gta_v_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Trevor GTA V matricás embléma" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Trevor GTA V matricás embléma.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -166,22 +166,31 @@
   <data name="Wade GTA V matrica tetkókkal" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Wade GTA V matrica tetkókkal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="trevor_gta_v_366x489_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\trevor_gta_v_366x489_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="wheel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\wheel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="background" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\background.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Üres, áttetsző fegyverválasztó kerék" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Üres, áttetsző fegyverválasztó kerék.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="panel_blur_732x529" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\panel_blur_732x529.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Képernyőkép 2026-11-30 112050" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Képernyőkép 2026-11-30 112050.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Üres, áttetsző fegyverválasztó kerék1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Üres, áttetsző fegyverválasztó kerék1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="dave_gta_v_card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dave_gta_v_card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="dave_gta_v_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\dave_gta_v_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="trevor_gta_v_366x489_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\trevor_gta_v_366x489_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

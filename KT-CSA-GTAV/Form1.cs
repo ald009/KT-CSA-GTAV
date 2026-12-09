@@ -22,6 +22,7 @@ namespace KT_CSA_GTAV
 
         readonly Font font1;
         readonly Font font2;
+        readonly Font fontlevel;
         public Form1()
         {
             InitializeComponent();
@@ -36,12 +37,15 @@ namespace KT_CSA_GTAV
 
             string fontPath1 = Path.GetFullPath(@"..\..\..\Fonts\ChaletLondonNineteenSixty.ttf");
             string fontPath2 = Path.GetFullPath(@"..\..\..\Fonts\Pricedown Bl.otf");
+            string fontPath3 = Path.GetFullPath(@"..\..\..\Fonts\ChaletComprime-CologneSixty.ttf");
 
             customFonts.AddFontFile(fontPath1);
             customFonts.AddFontFile(fontPath2);
+            customFonts.AddFontFile(fontPath3);
            
             font1 = new Font(customFonts.Families[0], 20, FontStyle.Regular);
-            font2 = new Font(customFonts.Families[1], 20, FontStyle.Regular);
+            font2 = new Font(customFonts.Families[2], 20, FontStyle.Regular);
+            fontlevel = new Font(customFonts.Families[1], 70, FontStyle.Regular);
 
             buttonMENU.Font = font2;
             buttonSTATS.Font = font2;
@@ -49,10 +53,22 @@ namespace KT_CSA_GTAV
             buttonITEMS.Font = font2;
             buttonEXIT.Font = font2;
 
+            labellevel.Font = fontlevel;
+            labelkd.Font = font1;
+
+            d1.Font = font1;
+            d2.Font = font1;
+            d3.Font = font1;
+            d4.Font = font1;
+            d5.Font = font1;
+            d6.Font = font1;
+            d7.Font = font1;
+
             phrases = 1;
 
             pictureBoxWEAPONWHEEL.Visible = false;
-          
+            panelstat.Visible = false;
+
         }
 
         private void buttonEXIT_Click(object sender, EventArgs e)
@@ -140,12 +156,14 @@ namespace KT_CSA_GTAV
             {
                 if (i == act)
                 {
-                    buttons[i - 1].BackColor = Color.PaleVioletRed;
+                    buttons[i - 1].BackColor = Color.FromArgb(255, 144, 126);
+                    buttons[i - 1].FlatAppearance.BorderSize = 1;
                     
                 }
                 else
                 {
                     buttons[i - 1].BackColor = Color.Transparent;
+                    buttons[i - 1].FlatAppearance.BorderSize = 0;
                 }
             }
 
@@ -211,16 +229,20 @@ namespace KT_CSA_GTAV
 
             if (phrase == 2)
             {
-                // Handle STATS phrase
+                panelstat.Visible = true;
+                
+                
             }
             else
             {
-                // Handle other phrases
+                panelstat.Visible = false;
+                
             }
 
             if (phrase == 3)
             {
                 pictureBoxWEAPONWHEEL.Visible = true;
+                
             }
             else
             {
