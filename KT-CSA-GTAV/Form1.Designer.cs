@@ -39,6 +39,19 @@
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel2 = new System.Windows.Forms.Panel();
             this.panelstat = new System.Windows.Forms.Panel();
+            this.d7 = new System.Windows.Forms.Label();
+            this.d6 = new System.Windows.Forms.Label();
+            this.d3 = new System.Windows.Forms.Label();
+            this.d5 = new System.Windows.Forms.Label();
+            this.d2 = new System.Windows.Forms.Label();
+            this.d4 = new System.Windows.Forms.Label();
+            this.d1 = new System.Windows.Forms.Label();
+            this.s7 = new System.Windows.Forms.PictureBox();
+            this.s6 = new System.Windows.Forms.PictureBox();
+            this.s3 = new System.Windows.Forms.PictureBox();
+            this.s5 = new System.Windows.Forms.PictureBox();
+            this.s2 = new System.Windows.Forms.PictureBox();
+            this.s4 = new System.Windows.Forms.PictureBox();
             this.s1 = new System.Windows.Forms.PictureBox();
             this.labelkd = new System.Windows.Forms.Label();
             this.labellevel = new System.Windows.Forms.Label();
@@ -52,31 +65,18 @@
             this.button10 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
-            this.d1 = new System.Windows.Forms.Label();
-            this.s2 = new System.Windows.Forms.PictureBox();
-            this.d2 = new System.Windows.Forms.Label();
-            this.s3 = new System.Windows.Forms.PictureBox();
-            this.d3 = new System.Windows.Forms.Label();
-            this.s4 = new System.Windows.Forms.PictureBox();
-            this.s5 = new System.Windows.Forms.PictureBox();
-            this.s6 = new System.Windows.Forms.PictureBox();
-            this.d4 = new System.Windows.Forms.Label();
-            this.d5 = new System.Windows.Forms.Label();
-            this.d6 = new System.Windows.Forms.Label();
-            this.s7 = new System.Windows.Forms.PictureBox();
-            this.d7 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panelstat.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.s7)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s6)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.s1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWEAPONWHEEL)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s5)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s6)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s7)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -237,6 +237,143 @@
             this.panelstat.Name = "panelstat";
             this.panelstat.Size = new System.Drawing.Size(426, 494);
             this.panelstat.TabIndex = 14;
+            // 
+            // d7
+            // 
+            this.d7.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d7.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d7.Location = new System.Drawing.Point(173, 374);
+            this.d7.Name = "d7";
+            this.d7.Size = new System.Drawing.Size(253, 29);
+            this.d7.TabIndex = 17;
+            this.d7.Text = "Professional";
+            this.d7.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d6
+            // 
+            this.d6.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d6.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d6.Location = new System.Drawing.Point(173, 332);
+            this.d6.Name = "d6";
+            this.d6.Size = new System.Drawing.Size(253, 29);
+            this.d6.TabIndex = 17;
+            this.d6.Text = "Professional";
+            this.d6.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d3
+            // 
+            this.d3.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d3.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d3.Location = new System.Drawing.Point(173, 209);
+            this.d3.Name = "d3";
+            this.d3.Size = new System.Drawing.Size(253, 29);
+            this.d3.TabIndex = 17;
+            this.d3.Text = "Professional";
+            this.d3.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d5
+            // 
+            this.d5.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d5.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d5.Location = new System.Drawing.Point(173, 291);
+            this.d5.Name = "d5";
+            this.d5.Size = new System.Drawing.Size(253, 29);
+            this.d5.TabIndex = 17;
+            this.d5.Text = "Professional";
+            this.d5.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d2
+            // 
+            this.d2.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d2.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d2.Location = new System.Drawing.Point(173, 167);
+            this.d2.Name = "d2";
+            this.d2.Size = new System.Drawing.Size(253, 29);
+            this.d2.TabIndex = 17;
+            this.d2.Text = "Professional";
+            this.d2.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d4
+            // 
+            this.d4.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d4.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d4.Location = new System.Drawing.Point(173, 250);
+            this.d4.Name = "d4";
+            this.d4.Size = new System.Drawing.Size(253, 29);
+            this.d4.TabIndex = 17;
+            this.d4.Text = "Professional";
+            this.d4.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // d1
+            // 
+            this.d1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.d1.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.d1.Location = new System.Drawing.Point(173, 124);
+            this.d1.Name = "d1";
+            this.d1.Size = new System.Drawing.Size(253, 30);
+            this.d1.TabIndex = 17;
+            this.d1.Text = "Professional";
+            this.d1.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // s7
+            // 
+            this.s7.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s7.Location = new System.Drawing.Point(6, 398);
+            this.s7.Name = "s7";
+            this.s7.Size = new System.Drawing.Size(415, 24);
+            this.s7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s7.TabIndex = 16;
+            this.s7.TabStop = false;
+            // 
+            // s6
+            // 
+            this.s6.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s6.Location = new System.Drawing.Point(6, 356);
+            this.s6.Name = "s6";
+            this.s6.Size = new System.Drawing.Size(415, 24);
+            this.s6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s6.TabIndex = 16;
+            this.s6.TabStop = false;
+            // 
+            // s3
+            // 
+            this.s3.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s3.Location = new System.Drawing.Point(6, 233);
+            this.s3.Name = "s3";
+            this.s3.Size = new System.Drawing.Size(415, 24);
+            this.s3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s3.TabIndex = 16;
+            this.s3.TabStop = false;
+            // 
+            // s5
+            // 
+            this.s5.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s5.Location = new System.Drawing.Point(6, 315);
+            this.s5.Name = "s5";
+            this.s5.Size = new System.Drawing.Size(415, 24);
+            this.s5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s5.TabIndex = 16;
+            this.s5.TabStop = false;
+            // 
+            // s2
+            // 
+            this.s2.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s2.Location = new System.Drawing.Point(6, 191);
+            this.s2.Name = "s2";
+            this.s2.Size = new System.Drawing.Size(415, 24);
+            this.s2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s2.TabIndex = 16;
+            this.s2.TabStop = false;
+            // 
+            // s4
+            // 
+            this.s4.Image = global::KT_CSA_GTAV.Properties.Resources._50;
+            this.s4.Location = new System.Drawing.Point(6, 274);
+            this.s4.Name = "s4";
+            this.s4.Size = new System.Drawing.Size(415, 24);
+            this.s4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.s4.TabIndex = 16;
+            this.s4.TabStop = false;
             // 
             // s1
             // 
@@ -436,143 +573,6 @@
             this.axWindowsMediaPlayer1.Visible = false;
             this.axWindowsMediaPlayer1.ClickEvent += new AxWMPLib._WMPOCXEvents_ClickEventHandler(this.axWindowsMediaPlayer1_ClickEvent);
             // 
-            // d1
-            // 
-            this.d1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d1.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d1.Location = new System.Drawing.Point(225, 124);
-            this.d1.Name = "d1";
-            this.d1.Size = new System.Drawing.Size(201, 30);
-            this.d1.TabIndex = 17;
-            this.d1.Text = "Professional";
-            this.d1.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // s2
-            // 
-            this.s2.Image = global::KT_CSA_GTAV.Properties.Resources._50;
-            this.s2.Location = new System.Drawing.Point(6, 191);
-            this.s2.Name = "s2";
-            this.s2.Size = new System.Drawing.Size(415, 24);
-            this.s2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.s2.TabIndex = 16;
-            this.s2.TabStop = false;
-            // 
-            // d2
-            // 
-            this.d2.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d2.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d2.Location = new System.Drawing.Point(225, 167);
-            this.d2.Name = "d2";
-            this.d2.Size = new System.Drawing.Size(201, 29);
-            this.d2.TabIndex = 17;
-            this.d2.Text = "Professional";
-            this.d2.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // s3
-            // 
-            this.s3.Image = global::KT_CSA_GTAV.Properties.Resources._50;
-            this.s3.Location = new System.Drawing.Point(6, 233);
-            this.s3.Name = "s3";
-            this.s3.Size = new System.Drawing.Size(415, 24);
-            this.s3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.s3.TabIndex = 16;
-            this.s3.TabStop = false;
-            // 
-            // d3
-            // 
-            this.d3.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d3.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d3.Location = new System.Drawing.Point(225, 209);
-            this.d3.Name = "d3";
-            this.d3.Size = new System.Drawing.Size(201, 29);
-            this.d3.TabIndex = 17;
-            this.d3.Text = "Professional";
-            this.d3.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // s4
-            // 
-            this.s4.Image = global::KT_CSA_GTAV.Properties.Resources._50;
-            this.s4.Location = new System.Drawing.Point(6, 274);
-            this.s4.Name = "s4";
-            this.s4.Size = new System.Drawing.Size(415, 24);
-            this.s4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.s4.TabIndex = 16;
-            this.s4.TabStop = false;
-            // 
-            // s5
-            // 
-            this.s5.Image = global::KT_CSA_GTAV.Properties.Resources._50;
-            this.s5.Location = new System.Drawing.Point(6, 315);
-            this.s5.Name = "s5";
-            this.s5.Size = new System.Drawing.Size(415, 24);
-            this.s5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.s5.TabIndex = 16;
-            this.s5.TabStop = false;
-            // 
-            // s6
-            // 
-            this.s6.Image = global::KT_CSA_GTAV.Properties.Resources._50;
-            this.s6.Location = new System.Drawing.Point(6, 356);
-            this.s6.Name = "s6";
-            this.s6.Size = new System.Drawing.Size(415, 24);
-            this.s6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.s6.TabIndex = 16;
-            this.s6.TabStop = false;
-            // 
-            // d4
-            // 
-            this.d4.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d4.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d4.Location = new System.Drawing.Point(225, 250);
-            this.d4.Name = "d4";
-            this.d4.Size = new System.Drawing.Size(201, 29);
-            this.d4.TabIndex = 17;
-            this.d4.Text = "Professional";
-            this.d4.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // d5
-            // 
-            this.d5.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d5.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d5.Location = new System.Drawing.Point(225, 291);
-            this.d5.Name = "d5";
-            this.d5.Size = new System.Drawing.Size(201, 29);
-            this.d5.TabIndex = 17;
-            this.d5.Text = "Professional";
-            this.d5.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // d6
-            // 
-            this.d6.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d6.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d6.Location = new System.Drawing.Point(225, 332);
-            this.d6.Name = "d6";
-            this.d6.Size = new System.Drawing.Size(201, 29);
-            this.d6.TabIndex = 17;
-            this.d6.Text = "Professional";
-            this.d6.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // s7
-            // 
-            this.s7.Image = global::KT_CSA_GTAV.Properties.Resources._50;
-            this.s7.Location = new System.Drawing.Point(6, 398);
-            this.s7.Name = "s7";
-            this.s7.Size = new System.Drawing.Size(415, 24);
-            this.s7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.s7.TabIndex = 16;
-            this.s7.TabStop = false;
-            // 
-            // d7
-            // 
-            this.d7.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.d7.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.d7.Location = new System.Drawing.Point(225, 374);
-            this.d7.Name = "d7";
-            this.d7.Size = new System.Drawing.Size(201, 29);
-            this.d7.TabIndex = 17;
-            this.d7.Text = "Professional";
-            this.d7.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -591,15 +591,15 @@
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panelstat.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.s7)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s6)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.s4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.s1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxWEAPONWHEEL)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s5)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s6)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.s7)).EndInit();
             this.ResumeLayout(false);
 
         }

@@ -6,7 +6,7 @@ using System.Drawing;
 using System.Drawing.Text;
 using System.IO;
 using System.Linq;
-using System.Reflection.Emit;
+
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -216,6 +216,13 @@ namespace KT_CSA_GTAV
 
         private void buttonSTATS_Click(object sender, EventArgs e)
         {
+
+            if (nincsadat)
+            {
+                nincsadat = false;
+                feltoltes();
+            }
+
             if (player > 0)
             {
                 phrases = 2;
@@ -223,40 +230,41 @@ namespace KT_CSA_GTAV
                 stats(player);
             }
 
+            
+        }
+
+        private void buttonWEAPONS_Click(object sender, EventArgs e)
+        {
+
             if (nincsadat)
             {
                 nincsadat = false;
                 feltoltes();
             }
 
-        }
-
-        private void buttonWEAPONS_Click(object sender, EventArgs e)
-        {
             if (player > 0)
             {
                 phrases = 3;
                 megjelenites(phrases);
             }
+            
+        }
+
+        private void buttonITEMS_Click(object sender, EventArgs e)
+        {
+
             if (nincsadat)
             {
                 nincsadat = false;
                 feltoltes();
             }
-        }
 
-        private void buttonITEMS_Click(object sender, EventArgs e)
-        {
             if (player > 0)
             {
                 phrases = 4;
                 megjelenites(phrases);
             }
-            if (nincsadat)
-            {
-                nincsadat = false;
-                feltoltes();
-            }
+            
         }
 
         #endregion
@@ -325,27 +333,92 @@ namespace KT_CSA_GTAV
         List<adatok> epsteinlist = new List<adatok>(8);
 
         Random rnd = new Random();
-        private void feltoltes() // realisztikusra csinaljam meg: level legyen egy meghatarozo valtozo pl.: rnd.Next(1, lvl/10)|||| nehol (pl a driving) legyen rnd.Next(lvl/10, 51)
+        private void feltoltes()
         {
+            
+
             for (int i = 1; i <= 8; i++)
             {
-                epsteinlist.Insert(i - 1, new adatok(rnd.Next(1, 500), rnd.Next(1, 30), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), rnd.Next(1, 51), nevek[i - 1]));
+                int lvl = rnd.Next(1, 500);
+                epsteinlist.Insert(i - 1, new adatok(lvl, rnd.Next(1, 30), rnd.Next(lvl/10, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 10, 51), rnd.Next(1, 51), nevek[i - 1]));
             }
         }
 
-        List<string> f1 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
-        List<string> f2 = new List<string>(5) { "Untrained", "Spray-and-Pray", "Police Training", "Military Training", "Dead-Eye" };
-        List<string> f3 = new List<string>(5) { "Fragile", "Weak", "Average", "Tough", "Bodybuilder" };
-        List<string> f4 = new List<string>(5) { "Clumsy", "Loud", "Sneaky", "Hunter", "Ninja" };
-        List<string> f5 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" }; // befejezni https://gta.fandom.com/wiki/Statistics_in_GTA_Online
-        List<string> f6 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
-        List<string> f7 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
+        readonly List<string> f1 = new List<string>(5) { "Lethargic", "Out of Shape", "Healthy", "Athlete", "Tri-Athlete" };
+        readonly List<string> f2 = new List<string>(5) { "Untrained", "Spray-and-Pray", "Police Training", "Military Training", "Dead-Eye" };
+        readonly List<string> f3 = new List<string>(5) { "Fragile", "Weak", "Average", "Tough", "Bodybuilder" };
+        readonly List<string> f4 = new List<string>(5) { "Clumsy", "Loud", "Sneaky", "Hunter", "Ninja" };
+        readonly List<string> f5 = new List<string>(5) { "Dangerous", "RC Pilot", "Commercial Pilot", "Fighter Pilot", "Ace" };
+        readonly List<string> f6 = new List<string>(5) { "Unlicensed", "Sunday Driver", "Commuter", "Street Racer", "Pro-Racer" };
+        readonly List<string> f7 = new List<string>(5) { "Normal", "Unstable", "Deranged", "Maniac", "Psychopath" };
         private void stats(int player)
         {
-            labellevel.Text = epsteinlist[player - 1].level.ToString(); // elobb error volt de nemtom mi valtozott
-            labelkd.Text = (epsteinlist[player - 1].kd / 10).ToString("0.0"); //itt valamiert 2,4 nem 2.4
+            labellevel.Text = epsteinlist[player - 1].level.ToString(); 
+            labelkd.Text = Convert.ToDouble(epsteinlist[player - 1].kd / 10.0).ToString("0.0").Replace(",", ".");
 
+            s(s1, epsteinlist[player - 1].stamina);
+            s(s2, epsteinlist[player - 1].strength);
+            s(s3, epsteinlist[player - 1].shooting);
+            s(s4, epsteinlist[player - 1].stealth);
+            s(s5, epsteinlist[player - 1].flying);
+            s(s6, epsteinlist[player - 1].driving);
+            s(s7, epsteinlist[player - 1].mentalstate);
+
+            d(d1, epsteinlist[player - 1].stamina, f1);
+            d(d2, epsteinlist[player - 1].strength, f2);
+            d(d3, epsteinlist[player - 1].shooting, f3);
+            d(d4, epsteinlist[player - 1].stealth, f4);
+            d(d5, epsteinlist[player - 1].flying, f5);
+            d(d6, epsteinlist[player - 1].driving, f6);
+            d(d7, epsteinlist[player - 1].mentalstate, f7);
+
+            void s(PictureBox ki, int mennyi)
+            {
+                string path;
+                if (mennyi < 5)
+                    path = @"..\..\..\Képek\stats\00.png";
+                else if (mennyi < 10)
+                    path = @"..\..\..\Képek\stats\05.png";
+                else if (mennyi < 15)
+                    path = @"..\..\..\Képek\stats\10.png";
+                else if (mennyi < 20)
+                    path = @"..\..\..\Képek\stats\15.png";
+                else if (mennyi < 25)
+                    path = @"..\..\..\Képek\stats\20.png";
+                else if (mennyi < 30)
+                    path = @"..\..\..\Képek\stats\25.png";
+                else if (mennyi < 35)
+                    path = @"..\..\..\Képek\stats\30.png";
+                else if (mennyi < 40)
+                    path = @"..\..\..\Képek\stats\35.png";
+                else if (mennyi < 45)
+                    path = @"..\..\..\Képek\stats\40.png";
+                else if (mennyi < 50)
+                    path = @"..\..\..\Képek\stats\45.png";
+                else
+                    path = @"..\..\..\Képek\stats\50.png";
+
+                ki.Image = Image.FromFile(Path.GetFullPath(path));
+
+
+            }
+
+            void d(Label ki, int mennyi, List<string> f)
+            {
+                if (mennyi < 10)
+                    ki.Text = f[0];
+                else if (mennyi < 20)
+                    ki.Text = f[1];
+                else if (mennyi < 30)
+                    ki.Text = f[2];
+                else if (mennyi < 40)
+                    ki.Text = f[3];
+                else
+                    ki.Text = f[4];
+            }
         }
+
+        
 
     }
 
