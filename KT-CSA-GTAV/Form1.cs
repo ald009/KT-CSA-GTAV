@@ -89,7 +89,6 @@ namespace KT_CSA_GTAV
 
             labellevel.Font = fontlevel;
             labelkd.Font = font1;
-
             d1.Font = font1;
             d2.Font = font1;
             d3.Font = font1;
@@ -98,9 +97,12 @@ namespace KT_CSA_GTAV
             d6.Font = font1;
             d7.Font = font1;
 
+            labelleftright.Font = font1;
+            labelweapon.Font = font1;
+
             phrases = 1;
 
-            pictureBoxWEAPONWHEEL.Visible = false;
+            panelweaponwheel.Visible = false;
             panelstat.Visible = false;
 
             nincsadat = true;
@@ -310,12 +312,12 @@ namespace KT_CSA_GTAV
 
             if (phrase == 3)
             {
-                pictureBoxWEAPONWHEEL.Visible = true;
+                panelweaponwheel.Visible = true;
                 
             }
             else
             {
-                pictureBoxWEAPONWHEEL.Visible = false;
+                panelweaponwheel.Visible = false;
             }
 
             if (phrase == 4)
