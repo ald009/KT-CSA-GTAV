@@ -39,11 +39,17 @@
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel2 = new System.Windows.Forms.Panel();
             this.panelweaponwheel = new System.Windows.Forms.Panel();
+            this.pictureBoxmelee = new System.Windows.Forms.PictureBox();
+            this.pictureBoxthrown = new System.Windows.Forms.PictureBox();
+            this.pictureBoxheavy = new System.Windows.Forms.PictureBox();
+            this.pictureBoxshotguns = new System.Windows.Forms.PictureBox();
+            this.pictureBoxsniperrifles = new System.Windows.Forms.PictureBox();
+            this.pictureBoxassultrifles = new System.Windows.Forms.PictureBox();
             this.pictureBoxmachineguns = new System.Windows.Forms.PictureBox();
             this.pictureBoxhandguns = new System.Windows.Forms.PictureBox();
             this.labelweapon = new System.Windows.Forms.Label();
             this.labelleftright = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureBoxright = new System.Windows.Forms.PictureBox();
             this.pictureBoxleft = new System.Windows.Forms.PictureBox();
             this.panelstat = new System.Windows.Forms.Panel();
             this.d7 = new System.Windows.Forms.Label();
@@ -71,18 +77,18 @@
             this.button10 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
-            this.pictureBoxmelee = new System.Windows.Forms.PictureBox();
-            this.pictureBoxassultrifles = new System.Windows.Forms.PictureBox();
-            this.pictureBoxsniperrifles = new System.Windows.Forms.PictureBox();
-            this.pictureBoxshotguns = new System.Windows.Forms.PictureBox();
-            this.pictureBoxheavy = new System.Windows.Forms.PictureBox();
-            this.pictureBoxthrown = new System.Windows.Forms.PictureBox();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panelweaponwheel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxmelee)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxthrown)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxheavy)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxshotguns)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxsniperrifles)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxassultrifles)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxmachineguns)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxhandguns)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxright)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxleft)).BeginInit();
             this.panelstat.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.s7)).BeginInit();
@@ -93,12 +99,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.s4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.s1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxmelee)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxassultrifles)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxsniperrifles)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxshotguns)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxheavy)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxthrown)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -239,6 +239,7 @@
             this.panelweaponwheel.BackColor = System.Drawing.Color.Transparent;
             this.panelweaponwheel.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.wheel;
             this.panelweaponwheel.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.panelweaponwheel.Controls.Add(this.labelweapon);
             this.panelweaponwheel.Controls.Add(this.pictureBoxmelee);
             this.panelweaponwheel.Controls.Add(this.pictureBoxthrown);
             this.panelweaponwheel.Controls.Add(this.pictureBoxheavy);
@@ -247,40 +248,101 @@
             this.panelweaponwheel.Controls.Add(this.pictureBoxassultrifles);
             this.panelweaponwheel.Controls.Add(this.pictureBoxmachineguns);
             this.panelweaponwheel.Controls.Add(this.pictureBoxhandguns);
-            this.panelweaponwheel.Controls.Add(this.labelweapon);
             this.panelweaponwheel.Controls.Add(this.labelleftright);
-            this.panelweaponwheel.Controls.Add(this.pictureBox1);
+            this.panelweaponwheel.Controls.Add(this.pictureBoxright);
             this.panelweaponwheel.Controls.Add(this.pictureBoxleft);
-            this.panelweaponwheel.Location = new System.Drawing.Point(78, 0);
+            this.panelweaponwheel.Location = new System.Drawing.Point(45, 0);
             this.panelweaponwheel.Name = "panelweaponwheel";
-            this.panelweaponwheel.Size = new System.Drawing.Size(580, 529);
+            this.panelweaponwheel.Size = new System.Drawing.Size(613, 529);
             this.panelweaponwheel.TabIndex = 15;
+            // 
+            // pictureBoxmelee
+            // 
+            this.pictureBoxmelee.Location = new System.Drawing.Point(258, 433);
+            this.pictureBoxmelee.Name = "pictureBoxmelee";
+            this.pictureBoxmelee.Size = new System.Drawing.Size(95, 51);
+            this.pictureBoxmelee.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxmelee.TabIndex = 4;
+            this.pictureBoxmelee.TabStop = false;
+            this.pictureBoxmelee.Click += new System.EventHandler(this.pictureBoxmelee_Click);
+            // 
+            // pictureBoxthrown
+            // 
+            this.pictureBoxthrown.Location = new System.Drawing.Point(113, 137);
+            this.pictureBoxthrown.Name = "pictureBoxthrown";
+            this.pictureBoxthrown.Size = new System.Drawing.Size(95, 57);
+            this.pictureBoxthrown.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxthrown.TabIndex = 3;
+            this.pictureBoxthrown.TabStop = false;
+            this.pictureBoxthrown.Click += new System.EventHandler(this.pictureBoxthrown_Click);
+            // 
+            // pictureBoxheavy
+            // 
+            this.pictureBoxheavy.Location = new System.Drawing.Point(0, 244);
+            this.pictureBoxheavy.Name = "pictureBoxheavy";
+            this.pictureBoxheavy.Size = new System.Drawing.Size(223, 84);
+            this.pictureBoxheavy.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxheavy.TabIndex = 3;
+            this.pictureBoxheavy.TabStop = false;
+            this.pictureBoxheavy.Click += new System.EventHandler(this.pictureBoxheavy_Click);
+            // 
+            // pictureBoxshotguns
+            // 
+            this.pictureBoxshotguns.Location = new System.Drawing.Point(56, 350);
+            this.pictureBoxshotguns.Name = "pictureBoxshotguns";
+            this.pictureBoxshotguns.Size = new System.Drawing.Size(202, 75);
+            this.pictureBoxshotguns.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxshotguns.TabIndex = 3;
+            this.pictureBoxshotguns.TabStop = false;
+            this.pictureBoxshotguns.Click += new System.EventHandler(this.pictureBoxshotguns_Click);
+            // 
+            // pictureBoxsniperrifles
+            // 
+            this.pictureBoxsniperrifles.Location = new System.Drawing.Point(341, 333);
+            this.pictureBoxsniperrifles.Name = "pictureBoxsniperrifles";
+            this.pictureBoxsniperrifles.Size = new System.Drawing.Size(272, 105);
+            this.pictureBoxsniperrifles.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxsniperrifles.TabIndex = 3;
+            this.pictureBoxsniperrifles.TabStop = false;
+            this.pictureBoxsniperrifles.Click += new System.EventHandler(this.pictureBoxsniperrifles_Click);
+            // 
+            // pictureBoxassultrifles
+            // 
+            this.pictureBoxassultrifles.Location = new System.Drawing.Point(400, 239);
+            this.pictureBoxassultrifles.Name = "pictureBoxassultrifles";
+            this.pictureBoxassultrifles.Size = new System.Drawing.Size(187, 75);
+            this.pictureBoxassultrifles.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxassultrifles.TabIndex = 3;
+            this.pictureBoxassultrifles.TabStop = false;
+            this.pictureBoxassultrifles.Click += new System.EventHandler(this.pictureBoxassultrifles_Click);
             // 
             // pictureBoxmachineguns
             // 
-            this.pictureBoxmachineguns.Location = new System.Drawing.Point(338, 132);
+            this.pictureBoxmachineguns.Location = new System.Drawing.Point(358, 137);
             this.pictureBoxmachineguns.Name = "pictureBoxmachineguns";
-            this.pictureBoxmachineguns.Size = new System.Drawing.Size(202, 75);
+            this.pictureBoxmachineguns.Size = new System.Drawing.Size(202, 62);
             this.pictureBoxmachineguns.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxmachineguns.TabIndex = 3;
             this.pictureBoxmachineguns.TabStop = false;
+            this.pictureBoxmachineguns.Click += new System.EventHandler(this.pictureBoxmachineguns_Click);
             // 
             // pictureBoxhandguns
             // 
-            this.pictureBoxhandguns.Location = new System.Drawing.Point(219, 67);
+            this.pictureBoxhandguns.Location = new System.Drawing.Point(233, 69);
             this.pictureBoxhandguns.Name = "pictureBoxhandguns";
             this.pictureBoxhandguns.Size = new System.Drawing.Size(152, 62);
             this.pictureBoxhandguns.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxhandguns.TabIndex = 3;
             this.pictureBoxhandguns.TabStop = false;
+            this.pictureBoxhandguns.Click += new System.EventHandler(this.pictureBoxhandguns_Click);
             // 
             // labelweapon
             // 
             this.labelweapon.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.labelweapon.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.labelweapon.Location = new System.Drawing.Point(184, 213);
+            this.labelweapon.Location = new System.Drawing.Point(207, 205);
             this.labelweapon.Name = "labelweapon";
-            this.labelweapon.Size = new System.Drawing.Size(205, 80);
+            this.labelweapon.Size = new System.Drawing.Size(193, 80);
             this.labelweapon.TabIndex = 2;
             this.labelweapon.Text = "Bullpup Rifle MK II";
             this.labelweapon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -290,31 +352,34 @@
             this.labelleftright.AutoSize = true;
             this.labelleftright.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.labelleftright.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.labelleftright.Location = new System.Drawing.Point(260, 297);
+            this.labelleftright.Location = new System.Drawing.Point(270, 296);
             this.labelleftright.Name = "labelleftright";
             this.labelleftright.Size = new System.Drawing.Size(66, 31);
             this.labelleftright.TabIndex = 1;
             this.labelleftright.Text = "1 / 2";
+            this.labelleftright.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // pictureBox1
+            // pictureBoxright
             // 
-            this.pictureBox1.Image = global::KT_CSA_GTAV.Properties.Resources.right;
-            this.pictureBox1.Location = new System.Drawing.Point(329, 296);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(30, 37);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
+            this.pictureBoxright.Image = global::KT_CSA_GTAV.Properties.Resources.right;
+            this.pictureBoxright.Location = new System.Drawing.Point(355, 296);
+            this.pictureBoxright.Name = "pictureBoxright";
+            this.pictureBoxright.Size = new System.Drawing.Size(30, 37);
+            this.pictureBoxright.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxright.TabIndex = 0;
+            this.pictureBoxright.TabStop = false;
+            this.pictureBoxright.Click += new System.EventHandler(this.pictureBoxright_Click);
             // 
             // pictureBoxleft
             // 
             this.pictureBoxleft.Image = global::KT_CSA_GTAV.Properties.Resources.left;
-            this.pictureBoxleft.Location = new System.Drawing.Point(219, 296);
+            this.pictureBoxleft.Location = new System.Drawing.Point(222, 296);
             this.pictureBoxleft.Name = "pictureBoxleft";
             this.pictureBoxleft.Size = new System.Drawing.Size(30, 37);
             this.pictureBoxleft.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxleft.TabIndex = 0;
             this.pictureBoxleft.TabStop = false;
+            this.pictureBoxleft.Click += new System.EventHandler(this.pictureBoxleft_Click);
             // 
             // panelstat
             // 
@@ -665,60 +730,6 @@
             this.axWindowsMediaPlayer1.Visible = false;
             this.axWindowsMediaPlayer1.ClickEvent += new AxWMPLib._WMPOCXEvents_ClickEventHandler(this.axWindowsMediaPlayer1_ClickEvent);
             // 
-            // pictureBoxmelee
-            // 
-            this.pictureBoxmelee.Location = new System.Drawing.Point(190, 433);
-            this.pictureBoxmelee.Name = "pictureBoxmelee";
-            this.pictureBoxmelee.Size = new System.Drawing.Size(205, 49);
-            this.pictureBoxmelee.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxmelee.TabIndex = 4;
-            this.pictureBoxmelee.TabStop = false;
-            // 
-            // pictureBoxassultrifles
-            // 
-            this.pictureBoxassultrifles.Location = new System.Drawing.Point(365, 239);
-            this.pictureBoxassultrifles.Name = "pictureBoxassultrifles";
-            this.pictureBoxassultrifles.Size = new System.Drawing.Size(202, 75);
-            this.pictureBoxassultrifles.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxassultrifles.TabIndex = 3;
-            this.pictureBoxassultrifles.TabStop = false;
-            // 
-            // pictureBoxsniperrifles
-            // 
-            this.pictureBoxsniperrifles.Location = new System.Drawing.Point(338, 352);
-            this.pictureBoxsniperrifles.Name = "pictureBoxsniperrifles";
-            this.pictureBoxsniperrifles.Size = new System.Drawing.Size(202, 75);
-            this.pictureBoxsniperrifles.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxsniperrifles.TabIndex = 3;
-            this.pictureBoxsniperrifles.TabStop = false;
-            // 
-            // pictureBoxshotguns
-            // 
-            this.pictureBoxshotguns.Location = new System.Drawing.Point(47, 352);
-            this.pictureBoxshotguns.Name = "pictureBoxshotguns";
-            this.pictureBoxshotguns.Size = new System.Drawing.Size(202, 75);
-            this.pictureBoxshotguns.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxshotguns.TabIndex = 3;
-            this.pictureBoxshotguns.TabStop = false;
-            // 
-            // pictureBoxheavy
-            // 
-            this.pictureBoxheavy.Location = new System.Drawing.Point(0, 239);
-            this.pictureBoxheavy.Name = "pictureBoxheavy";
-            this.pictureBoxheavy.Size = new System.Drawing.Size(202, 75);
-            this.pictureBoxheavy.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxheavy.TabIndex = 3;
-            this.pictureBoxheavy.TabStop = false;
-            // 
-            // pictureBoxthrown
-            // 
-            this.pictureBoxthrown.Location = new System.Drawing.Point(37, 132);
-            this.pictureBoxthrown.Name = "pictureBoxthrown";
-            this.pictureBoxthrown.Size = new System.Drawing.Size(202, 75);
-            this.pictureBoxthrown.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxthrown.TabIndex = 3;
-            this.pictureBoxthrown.TabStop = false;
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -738,9 +749,15 @@
             this.panel2.ResumeLayout(false);
             this.panelweaponwheel.ResumeLayout(false);
             this.panelweaponwheel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxmelee)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxthrown)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxheavy)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxshotguns)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxsniperrifles)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxassultrifles)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxmachineguns)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxhandguns)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxright)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxleft)).EndInit();
             this.panelstat.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.s7)).EndInit();
@@ -751,12 +768,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.s4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.s1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxmelee)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxassultrifles)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxsniperrifles)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxshotguns)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxheavy)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxthrown)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -799,7 +810,7 @@
         private System.Windows.Forms.PictureBox s7;
         private System.Windows.Forms.Panel panelweaponwheel;
         private System.Windows.Forms.PictureBox pictureBoxleft;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.PictureBox pictureBoxright;
         private System.Windows.Forms.Label labelleftright;
         private System.Windows.Forms.Label labelweapon;
         private System.Windows.Forms.PictureBox pictureBoxhandguns;

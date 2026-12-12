@@ -26,7 +26,7 @@ namespace KT_CSA_GTAV
 
         bool nincsadat;
 
-        List <string> nevek = new List<string>(8) { "Dave", "Franklin", "Lamar", "Michael", "Simeon", "Tonya", "Trevor", "Wade" };
+        readonly List<string> nevek = new List<string>(8) { "Dave", "Franklin", "Lamar", "Michael", "Simeon", "Tonya", "Trevor", "Wade" };
 
         public class adatok
         {
@@ -57,6 +57,32 @@ namespace KT_CSA_GTAV
                 this.name = name;
             }
         }
+
+        public class fegyverek
+        {
+            public List<int> handguns { get; set; }
+            public List<int> machineguns { get; set; }
+            public List<int> assultrifles { get; set; }
+            public List<int> sniperrifles { get; set; }
+            public List<int> melee { get; set; }
+            public List<int> shotguns { get; set; }
+            public List<int> heavy { get; set; }
+            public List<int> thrown { get; set; }
+            public fegyverek(List<int> handguns, List<int> machineguns, List<int> assultrifles,
+                List<int> sniperrifles, List<int> melee, List<int> shotguns, List<int> heavy,
+                List<int> thrown)
+            {
+                this.handguns = handguns;
+                this.machineguns = machineguns;
+                this.assultrifles = assultrifles;
+                this.sniperrifles = sniperrifles;
+                this.melee = melee;
+                this.shotguns = shotguns;
+                this.heavy = heavy;
+                this.thrown = thrown;
+            }
+
+        }
         public Form1()
         {
             InitializeComponent();
@@ -66,7 +92,7 @@ namespace KT_CSA_GTAV
             axWindowsMediaPlayer1.uiMode = "none";
             axWindowsMediaPlayer1.Visible = true;
             axWindowsMediaPlayer1.BringToFront();
-            axWindowsMediaPlayer1.Location = new Point(0,0);
+            axWindowsMediaPlayer1.Location = new Point(0, 0);
             timer1.Start();
 
             string fontPath1 = Path.GetFullPath(@"..\..\..\Fonts\ChaletLondonNineteenSixty.ttf");
@@ -76,7 +102,7 @@ namespace KT_CSA_GTAV
             customFonts.AddFontFile(fontPath1);
             customFonts.AddFontFile(fontPath2);
             customFonts.AddFontFile(fontPath3);
-           
+
             font1 = new Font(customFonts.Families[0], 20, FontStyle.Regular);
             font2 = new Font(customFonts.Families[2], 20, FontStyle.Regular);
             fontlevel = new Font(customFonts.Families[1], 70, FontStyle.Regular);
@@ -111,16 +137,16 @@ namespace KT_CSA_GTAV
 
         private void buttonEXIT_Click(object sender, EventArgs e)
         {
-         
+
             Application.Exit();
         }
 
         #region elejevideo
 
-        
+
         private void timer1_Tick(object sender, EventArgs e)
         {
-            
+
 
             if (axWindowsMediaPlayer1.playState == WMPLib.WMPPlayState.wmppsPlaying)
             {
@@ -183,7 +209,7 @@ namespace KT_CSA_GTAV
             playervalaszt(8);
         }
 
-        
+
         private void playervalaszt(int act)
         {
             player = act;
@@ -196,7 +222,7 @@ namespace KT_CSA_GTAV
                 {
                     buttons[i - 1].BackColor = Color.FromArgb(255, 144, 126);
                     buttons[i - 1].FlatAppearance.BorderSize = 1;
-                    
+
                 }
                 else
                 {
@@ -232,7 +258,7 @@ namespace KT_CSA_GTAV
                 stats(player);
             }
 
-            
+
         }
 
         private void buttonWEAPONS_Click(object sender, EventArgs e)
@@ -248,8 +274,9 @@ namespace KT_CSA_GTAV
             {
                 phrases = 3;
                 megjelenites(phrases);
+                weapons(player);
             }
-            
+
         }
 
         private void buttonITEMS_Click(object sender, EventArgs e)
@@ -266,7 +293,7 @@ namespace KT_CSA_GTAV
                 phrases = 4;
                 megjelenites(phrases);
             }
-            
+
         }
 
         #endregion
@@ -301,19 +328,19 @@ namespace KT_CSA_GTAV
             if (phrase == 2)
             {
                 panelstat.Visible = true;
-                
-                
+
+
             }
             else
             {
                 panelstat.Visible = false;
-                
+
             }
 
             if (phrase == 3)
             {
                 panelweaponwheel.Visible = true;
-                
+
             }
             else
             {
@@ -334,15 +361,45 @@ namespace KT_CSA_GTAV
 
         List<adatok> epsteinlist = new List<adatok>(8);
 
+        List<fegyverek> mikulaslista = new List<fegyverek>(8);
+
         Random rnd = new Random();
         private void feltoltes()
         {
-            
 
-            for (int i = 1; i <= 8; i++)
+
+            for (int i = 0; i < 8; i++)
             {
                 int lvl = rnd.Next(1, 500);
-                epsteinlist.Insert(i - 1, new adatok(lvl, rnd.Next(1, 30), rnd.Next(lvl/10, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 10, 51), rnd.Next(1, 51), nevek[i - 1]));
+                epsteinlist.Insert(i, new adatok(lvl, rnd.Next(1, 30), rnd.Next(lvl / 10, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 10, 51), rnd.Next(1, 51), nevek[i]));
+
+                List<List<int>> _fegyverek = new List<List<int>>();
+
+                int[] maxWeapons = { 20, 13, 13, 6, 19, 10, 9, 10 };
+
+                for (int j = 0; j < 8; j++)
+                {
+                    List<int> weapons = new List<int>();
+
+                    int amount = rnd.Next(1, maxWeapons[j] + 1);
+
+                    while (weapons.Count < amount)
+                    {
+                        int akt = rnd.Next(0, maxWeapons[j]);
+
+                        if (!weapons.Contains(akt))
+                        {
+                            weapons.Add(akt);
+                        }
+                    }
+
+                    weapons.Sort();
+                    _fegyverek.Add(weapons);
+
+                }
+
+                mikulaslista.Insert(i, new fegyverek(_fegyverek[0], _fegyverek[1], _fegyverek[2], _fegyverek[3], _fegyverek[4], _fegyverek[5], _fegyverek[6], _fegyverek[7]));
+
             }
         }
 
@@ -355,7 +412,7 @@ namespace KT_CSA_GTAV
         readonly List<string> f7 = new List<string>(5) { "Normal", "Unstable", "Deranged", "Maniac", "Psychopath" };
         private void stats(int player)
         {
-            labellevel.Text = epsteinlist[player - 1].level.ToString(); 
+            labellevel.Text = epsteinlist[player - 1].level.ToString();
             labelkd.Text = Convert.ToDouble(epsteinlist[player - 1].kd / 10.0).ToString("0.0").Replace(",", ".");
 
             s(s1, epsteinlist[player - 1].stamina);
@@ -420,8 +477,121 @@ namespace KT_CSA_GTAV
             }
         }
 
-        
+        readonly List<string> _handguns = new List<string>(20) { "AP Pistol", "Ceramic Pistol", "Combat Pistol", "Double-Action Revolver", "Flare Gun", "Heavy Pistol", "Heavy Revolver", "Heavy Revolver MK II", "Marksman Pistol", "Navy Revolver", "Perico Pistol", "Pistol .50", "Pistol", "Pistol MK II", "SNS Pistol", "SNS Pistol MK II", "Stun Gun", "Up-n-Atomizer", "Vintage Pistol", "WM 29 Pistol" };
+        readonly List<string> _machineguns = new List<string>(13) { "Assault SMG", "Combat MG", "Combat MG MK II", "Combat PDW", "Gusenberg Sweeper", "Machine Pistol", "MG", "Micro SMG", "Mini SMG", "SMG", "SMG MK II", "Tactical SMG", "Unholy Hellbringer" };
+        readonly List<string> _assultrifles = new List<string>(13) { "Advanced Rifle", "Assault Rifle", "Assault Rifle MK II", "Bullpup Rifle", "Bullpup Rifle MK II", "Carbine Rifle", "Carbine Rifle MK II", "Compact Rifle", "Heavy Rifle", "Military Rifle", "Service Carbine", "Special Carbine", "Special Carbine MK II" };
+        readonly List<string> _sniperrifles = new List<string>(6) { "Heavy Sniper", "Heavy Sniper MK II", "Marksman Rifle", "Marksman Rifle MK II", "Precision Rifle", "Sniper Rifle" };
+        readonly List<string> _melee = new List<string>(19) { "Antique Cavalry Dagger", "Baseball Bat", "Battle Axe", "Broken Bottle", "Candy Cane", "Crowbar", "Fist", "Flashlight", "Golf Club", "Hammer", "Hatchet", "Knife", "Knuckledusters", "Machete", "Nightstick", "Pipe Wrench", "Pool Cue", "Stone Hatchet", "Switchblade" };
+        readonly List<string> _shotguns = new List<string>(10) { "Assault Shotgun", "Bullpup Shotgun", "Combat Shotgun", "Double Barrel Shotgun", "Heavy Shotgun", "Musket", "Pump Shotgun", "Pump Shotgun MK II", "Sawed-Off Shotgun", "Sweeper Shotgun" };
+        readonly List<string> _heavy = new List<string>(9) { "Compact EMP Launcher", "Compact Grenade Launcher", "Firework Launcher", "Grenade Launcher", "Homing Launcher", "Minigun", "Railgun", "RPG", "Widowmaker" };
+        readonly List<string> _thrown = new List<string>(10) { "Baseball", "Flare", "Grenade", "Jerry Can", "Molotov Cocktail", "Pipe Bomb", "Proximity Mine", "Snowball", "Sticky Bomb", "Tear Gas" };
+        private void weapons(int player)
+        {
+            pictureBoxhandguns.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Handguns\{_handguns[mikulaslista[player - 1].handguns[0]]}.png"));
+            pictureBoxmachineguns.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Machineguns\{_machineguns[mikulaslista[player - 1].machineguns[0]]}.png"));
+            pictureBoxassultrifles.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Assultrifles\{_assultrifles[mikulaslista[player - 1].assultrifles[0]]}.png"));
+            pictureBoxsniperrifles.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Sniperrifles\{_sniperrifles[mikulaslista[player - 1].sniperrifles[0]]}.png"));
+            pictureBoxmelee.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Melee\{_melee[mikulaslista[player - 1].melee[0]]}.png"));
+            pictureBoxshotguns.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Shotguns\{_shotguns[mikulaslista[player - 1].shotguns[0]]}.png"));
+            pictureBoxheavy.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Heavy\{_heavy[mikulaslista[player - 1].heavy[0]]}.png"));
+            pictureBoxthrown.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\Thrown\{_thrown[mikulaslista[player - 1].thrown[0]]}.png"));
 
+            labelweapon.Visible = false;
+            labelleftright.Visible = false;
+            pictureBoxleft.Visible = false;
+            pictureBoxright.Visible = false;
+        }
+
+        int aktiv = 1;
+
+        private void pictureBoxhandguns_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel0.png"));
+            kepmegszoveg(aktiv, pictureBoxhandguns, _handguns, mikulaslista[player - 1].handguns, "Handguns");
+        }
+
+        private void pictureBoxmachineguns_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel1.png"));
+            kepmegszoveg(aktiv, pictureBoxmachineguns, _machineguns, mikulaslista[player - 1].machineguns, "Machineguns");
+        }
+
+        private void pictureBoxassultrifles_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel2.png"));
+            kepmegszoveg(aktiv, pictureBoxassultrifles, _assultrifles, mikulaslista[player - 1].assultrifles, "Assultrifles");
+        }
+
+        private void pictureBoxsniperrifles_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel3.png"));
+            kepmegszoveg(aktiv, pictureBoxsniperrifles, _sniperrifles, mikulaslista[player - 1].sniperrifles, "Sniperrifles");
+        }
+
+        private void pictureBoxmelee_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel4.png"));
+            kepmegszoveg(aktiv, pictureBoxmelee, _melee, mikulaslista[player - 1].melee, "Melee");
+        }
+
+        private void pictureBoxshotguns_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel5.png"));
+            kepmegszoveg(aktiv, pictureBoxshotguns, _shotguns, mikulaslista[player - 1].shotguns, "Shotguns");
+        }
+
+        private void pictureBoxheavy_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel6.png"));
+            kepmegszoveg(aktiv, pictureBoxheavy, _heavy, mikulaslista[player - 1].heavy, "Heavy");
+        }
+
+        private void pictureBoxthrown_Click(object sender, EventArgs e)
+        {
+            aktiv = 1;
+            panelweaponwheel.BackgroundImage = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\wheel7.png"));
+            kepmegszoveg(aktiv, pictureBoxthrown, _thrown, mikulaslista[player - 1].thrown, "Thrown");
+        }
+
+        private void pictureBoxleft_Click(object sender, EventArgs e)
+        {
+            if (aktiv > 1)
+            {
+                aktiv--;
+                kepmegszoveg(aktiv, mentsedelkerlek[1], mentsedelkerlek[2], mentsedelkerlek[3], mentsedelkerlek[4]);
+            }
+        }
+
+        private void pictureBoxright_Click(object sender, EventArgs e)
+        {
+            if (aktiv < mentsedelkerlek[3].Count)
+            {
+                aktiv++;
+                kepmegszoveg(aktiv, mentsedelkerlek[1], mentsedelkerlek[2], mentsedelkerlek[3], mentsedelkerlek[4]);
+            }
+        }
+        List<dynamic> mentsedelkerlek;
+       
+        private void kepmegszoveg(int aktiv, PictureBox pic, List <string> weaponlist, List <int> masik, string weapontype)
+        {
+            mentsedelkerlek = new List<dynamic> { aktiv, pic, weaponlist, masik, weapontype };
+
+            labelweapon.Text = weaponlist[masik[aktiv - 1]];
+            labelleftright.Text = aktiv + " / " + masik.Count.ToString();
+            pic.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\weapons\{weapontype}\{weaponlist[masik[aktiv - 1]]}.png"));
+
+            labelweapon.Visible = true;
+            labelleftright.Visible = true;
+            pictureBoxleft.Visible = true;
+            pictureBoxright.Visible = true;
+        }
     }
 
 }
