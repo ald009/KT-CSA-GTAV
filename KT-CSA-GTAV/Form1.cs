@@ -129,7 +129,9 @@ namespace KT_CSA_GTAV
             phrases = 1;
 
             panelweaponwheel.Visible = false;
+            panelweaponwheel.Location = new Point(70, 0);
             panelstat.Visible = false;
+            panelstat.Location = new Point(303, 35);
 
             nincsadat = true;
 

@@ -39,6 +39,7 @@
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel2 = new System.Windows.Forms.Panel();
             this.panelweaponwheel = new System.Windows.Forms.Panel();
+            this.labelweapon = new System.Windows.Forms.Label();
             this.pictureBoxmelee = new System.Windows.Forms.PictureBox();
             this.pictureBoxthrown = new System.Windows.Forms.PictureBox();
             this.pictureBoxheavy = new System.Windows.Forms.PictureBox();
@@ -47,7 +48,6 @@
             this.pictureBoxassultrifles = new System.Windows.Forms.PictureBox();
             this.pictureBoxmachineguns = new System.Windows.Forms.PictureBox();
             this.pictureBoxhandguns = new System.Windows.Forms.PictureBox();
-            this.labelweapon = new System.Windows.Forms.Label();
             this.labelleftright = new System.Windows.Forms.Label();
             this.pictureBoxright = new System.Windows.Forms.PictureBox();
             this.pictureBoxleft = new System.Windows.Forms.PictureBox();
@@ -251,10 +251,21 @@
             this.panelweaponwheel.Controls.Add(this.labelleftright);
             this.panelweaponwheel.Controls.Add(this.pictureBoxright);
             this.panelweaponwheel.Controls.Add(this.pictureBoxleft);
-            this.panelweaponwheel.Location = new System.Drawing.Point(45, 0);
+            this.panelweaponwheel.Location = new System.Drawing.Point(70, 0);
             this.panelweaponwheel.Name = "panelweaponwheel";
             this.panelweaponwheel.Size = new System.Drawing.Size(613, 529);
             this.panelweaponwheel.TabIndex = 15;
+            // 
+            // labelweapon
+            // 
+            this.labelweapon.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.labelweapon.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.labelweapon.Location = new System.Drawing.Point(207, 205);
+            this.labelweapon.Name = "labelweapon";
+            this.labelweapon.Size = new System.Drawing.Size(193, 80);
+            this.labelweapon.TabIndex = 2;
+            this.labelweapon.Text = "Bullpup Rifle MK II";
+            this.labelweapon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pictureBoxmelee
             // 
@@ -288,9 +299,9 @@
             // 
             // pictureBoxshotguns
             // 
-            this.pictureBoxshotguns.Location = new System.Drawing.Point(56, 350);
+            this.pictureBoxshotguns.Location = new System.Drawing.Point(32, 350);
             this.pictureBoxshotguns.Name = "pictureBoxshotguns";
-            this.pictureBoxshotguns.Size = new System.Drawing.Size(202, 75);
+            this.pictureBoxshotguns.Size = new System.Drawing.Size(247, 77);
             this.pictureBoxshotguns.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxshotguns.TabIndex = 3;
             this.pictureBoxshotguns.TabStop = false;
@@ -328,24 +339,13 @@
             // 
             // pictureBoxhandguns
             // 
-            this.pictureBoxhandguns.Location = new System.Drawing.Point(233, 69);
+            this.pictureBoxhandguns.Location = new System.Drawing.Point(233, 74);
             this.pictureBoxhandguns.Name = "pictureBoxhandguns";
-            this.pictureBoxhandguns.Size = new System.Drawing.Size(152, 62);
+            this.pictureBoxhandguns.Size = new System.Drawing.Size(152, 57);
             this.pictureBoxhandguns.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxhandguns.TabIndex = 3;
             this.pictureBoxhandguns.TabStop = false;
             this.pictureBoxhandguns.Click += new System.EventHandler(this.pictureBoxhandguns_Click);
-            // 
-            // labelweapon
-            // 
-            this.labelweapon.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.labelweapon.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.labelweapon.Location = new System.Drawing.Point(207, 205);
-            this.labelweapon.Name = "labelweapon";
-            this.labelweapon.Size = new System.Drawing.Size(193, 80);
-            this.labelweapon.TabIndex = 2;
-            this.labelweapon.Text = "Bullpup Rifle MK II";
-            this.labelweapon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // labelleftright
             // 
