@@ -83,6 +83,16 @@ namespace KT_CSA_GTAV
             }
 
         }
+
+        public class itemek
+        {
+            public List<string> names { get; set; }
+            public itemek(List<string> names)
+            {
+                this.names = names;
+                
+            }
+        }
         public Form1()
         {
             InitializeComponent();
@@ -122,9 +132,12 @@ namespace KT_CSA_GTAV
             d5.Font = font1;
             d6.Font = font1;
             d7.Font = font1;
+            labelstat2.Font = font2;
 
             labelleftright.Font = font1;
             labelweapon.Font = font1;
+
+            labelhover.Font = font2;
 
             phrases = 1;
 
@@ -134,6 +147,7 @@ namespace KT_CSA_GTAV
             panelstat.Location = new Point(303, 35);
             panelstat2.Visible = false;
             panelstat2.Location = new Point(-296, 0);
+            panelitems.Visible = false;
 
             nincsadat = true;
 
@@ -259,6 +273,7 @@ namespace KT_CSA_GTAV
             {
                 phrases = 2;
                 megjelenites(phrases);
+
                 stats(player);
             }
 
@@ -278,6 +293,7 @@ namespace KT_CSA_GTAV
             {
                 phrases = 3;
                 megjelenites(phrases);
+
                 weapons(player);
             }
 
@@ -296,6 +312,8 @@ namespace KT_CSA_GTAV
             {
                 phrases = 4;
                 megjelenites(phrases);
+
+                itemhuha(player);
             }
 
         }
@@ -355,11 +373,11 @@ namespace KT_CSA_GTAV
 
             if (phrase == 4)
             {
-                // Handle ITEMS phrase
+                panelitems.Visible = true;
             }
             else
             {
-                // Handle other phrases
+                panelitems.Visible = false;
             }
 
         }
@@ -369,6 +387,8 @@ namespace KT_CSA_GTAV
 
         List<fegyverek> mikulaslista = new List<fegyverek>(8);
 
+        List<itemek> mentalista = new List<itemek>(8);
+
         Random rnd = new Random();
         private void feltoltes()
         {
@@ -376,9 +396,11 @@ namespace KT_CSA_GTAV
 
             for (int i = 0; i < 8; i++)
             {
+                //statok
                 int lvl = rnd.Next(1, 500);
                 epsteinlist.Insert(i, new adatok(lvl, rnd.Next(1, 30), rnd.Next(lvl / 10, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 20, 51), rnd.Next(lvl / 10, 51), rnd.Next(1, 51), nevek[i]));
 
+                //fegyverek
                 List<List<int>> _fegyverek = new List<List<int>>();
 
                 int[] maxWeapons = { 20, 13, 13, 6, 19, 10, 9, 10 };
@@ -406,6 +428,21 @@ namespace KT_CSA_GTAV
 
                 mikulaslista.Insert(i, new fegyverek(_fegyverek[0], _fegyverek[1], _fegyverek[2], _fegyverek[3], _fegyverek[4], _fegyverek[5], _fegyverek[6], _fegyverek[7]));
 
+                //itemek
+                int ennyi = rnd.Next(10, 233);
+                List<string> _itemek = new List<string>(ennyi);
+                List<int> ezek = new List<int>();
+                for (int j = 0; j < ennyi; j++)
+                {
+                    int akt = rnd.Next(0, 232);
+                    if (!ezek.Contains(akt))
+                    {
+                        _itemek.Add(items[akt]);
+                        ezek.Add(akt);
+                    }
+                }
+                mentalista.Insert(i, new itemek(_itemek));
+
             }
         }
 
@@ -420,6 +457,8 @@ namespace KT_CSA_GTAV
         {
 
             pictureBoxstat2.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\characters\gifek\{epsteinlist[player - 1].name}kebab.gif")); //nagyon fontos hogy kebab a neve
+            labelstat2.Text = epsteinlist[player - 1].name;
+
 
             labellevel.Text = epsteinlist[player - 1].level.ToString();
             labelkd.Text = Convert.ToDouble(epsteinlist[player - 1].kd / 10.0).ToString("0.0").Replace(",", ".");
@@ -601,6 +640,320 @@ namespace KT_CSA_GTAV
             pictureBoxleft.Visible = true;
             pictureBoxright.Visible = true;
         }
+
+        List<string> items = new List<string> // disznó képfelismerés listája
+            {
+                "acetone",
+                "adrenaline_shot",
+                "advancedlockpick",
+                "advancedrepairkit",
+                "aluminum",
+                "aluminumoxide",
+                "ammo_box_empty",
+                "angle_grinder",
+                "apple",
+                "armor",
+                "backpack",
+                "baking_soda",
+                "banana",
+                "bandage",
+                "bank_card",
+                "beer",
+                "binoculars",
+                "blood_bag",
+                "body_camera",
+                "bread",
+                "breathalyzer",
+                "burger",
+
+                "burrito",
+                "business_card",
+                "camera",
+                "candy",
+                "car_door",
+                "car_hood",
+                "car_jack",
+                "cartridge_case",
+                "cash",
+                "cash_roll",
+                "cash_stack",
+                "casinochips",
+                "catalytic_converter",
+                "chips_bag",
+                "chocolate_bar",
+                "cigarette_pack",
+                "cleaningkit",
+                "cloth",
+                "cocaineleaf",
+                "coconut_water",
+                "coffee",
+                "coke_brick",
+
+                "coke_small_brick",
+                "cokebaggy",
+                "contract_paper",
+                "cooked_fish",
+                "cookies",
+                "copper",
+                "copper_wire",
+                "corn",
+                "crack_baggy",
+                "crowbar",
+                "crypto_ledger",
+                "cryptostick",
+                "defibrillator",
+                "diamond",
+                "diamond_ring",
+                "diving_gear",
+                "donut",
+                "drill",
+                "driver_license",
+                "drone",
+                "drum_magazine",
+                "duct_tape",
+
+                "duffel_bag",
+                "electronickit",
+                "empty_bottle",
+                "empty_evidence_bag",
+                "empty_weed_bag",
+                "energy_drink",
+                "evidence_marker",
+                "extended_magazine",
+                "filled_evidence_bag",
+                "fingerprint_scanner",
+                "firework",
+                "firstaid",
+                "fishing_license",
+                "fishing_rod",
+                "flashlight",
+                "flashlight_attachment",
+                "gaming_console",
+                "garage_remote",
+                "gatecrack",
+                "gauze",
+                "glass",
+                "gold_coin",
+
+                "gold_earrings",
+                "gold_ore",
+                "goldbar",
+                "goldchain",
+                "golden_watch",
+                "gps_tracker",
+                "grape",
+                "grapejuice",
+                "grip_attachment",
+                "hacking_device",
+                "hammer",
+                "handcuffs",
+                "harness",
+                "heavyarmor",
+                "holoscope_attachment",
+                "hotdog",
+                "house_key",
+                "hunting_license",
+                "ice_cubes",
+                "id_card",
+                "ifaks",
+                "iron",
+
+                "ironoxide",
+                "jerry_can",
+                "joint",
+                "juice_carton",
+                "kurkakola",
+                "laptop",
+                "largescope_attachment",
+                "lawyerpass",
+                "leather",
+                "lighter",
+                "lockpick",
+                "medical_report",
+                "medkit",
+                "megaphone",
+                "metalscrap",
+                "meth",
+                "meth_bag",
+                "mg_ammo",
+                "milk_carton",
+                "milkshake",
+                "moneybag",
+                "morphine",
+
+                "motel_key",
+                "muzzle_brake",
+                "nitrous",
+                "orange",
+                "oxy",
+                "oxygen_mask",
+                "painkillers",
+                "passport",
+                "pearl_necklace",
+                "phone",
+                "pickaxe",
+                "pinger",
+                "pistol_ammo",
+                "pistol_magazine",
+                "pizza_slice",
+                "plastic",
+                "pliers",
+                "police_badge",
+                "police_flashlight",
+                "police_stormram",
+                "police_tablet",
+                "radio",
+
+                "radioscanner",
+                "receipt",
+                "repairkit",
+                "rifle_ammo",
+                "rifle_magazine",
+                "rolling_paper",
+                "rope",
+                "rubber",
+                "sandwich",
+                "screwdriver",
+                "screws",
+                "security_card_01",
+                "security_card_02",
+                "shotgun_ammo",
+                "shovel",
+                "silver_bar",
+                "sim_card",
+                "smallscope_attachment",
+                "smartwatch",
+                "smg_ammo",
+                "snp_ammo",
+                "soda_bottle",
+
+                "spike_strip",
+                "splint",
+                "sprunk",
+                "steak",
+                "steel",
+                "stethoscope",
+                "stickynote",
+                "strawberry",
+                "suppressor_attachment",
+                "syringe",
+                "tablet",
+                "taco",
+                "taser",
+                "tea_cup",
+                "tenkgoldchain",
+                "thermalscope_attachment",
+                "tirerepairkit",
+                "tomato",
+                "toolbox",
+                "tosti",
+                "tourniquet",
+                "trash_bag",
+
+                "trojan_usb",
+                "tunerlaptop",
+                "umbrella",
+                "usb_drive",
+                "veh_armor",
+                "veh_brakes",
+                "veh_engine",
+                "veh_exterior",
+                "veh_interior",
+                "veh_neons",
+                "veh_plates",
+                "veh_suspension",
+                "veh_tint",
+                "veh_transmission",
+                "veh_turbo",
+                "veh_wheels",
+                "veh_xenons",
+                "vehicle_key",
+                "vehicle_oil",
+                "vehicle_remote_key",
+                "vodka",
+                "water_bottle",
+
+                "weapon_barrel",
+                "weapon_trigger",
+                "weaponlicense",
+                "weed_brick",
+                "weed_bud",
+                "weed_nutrition",
+                "weed_seed",
+                "whiskey",
+                "wine",
+                "wood_plank",
+                "wrench",
+                "xtcbaggy"
+            };
+
+        private void itemhuha(int player)
+        {
+            flowLayoutPanelitems.Controls.Clear();
+
+            foreach (string item in mentalista[player - 1].names)
+            {
+                PictureBox pic = new PictureBox();
+
+                pic.Width = 50;
+                pic.Height = 50;
+
+                pic.SizeMode = PictureBoxSizeMode.Zoom;
+                pic.BorderStyle = BorderStyle.None;
+                pic.Margin = new Padding(0);
+                pic.Cursor = Cursors.Hand;
+
+                string path = Path.GetFullPath(
+                    $@"..\..\..\Képek\items\{item}.png"
+                );
+
+                if (File.Exists(path))
+                {
+                    pic.Image = Image.FromFile(path);
+                }
+
+                pic.Tag = item;
+
+                pic.MouseEnter += Item_MouseEnter;
+                pic.MouseMove += Item_MouseMove;
+                pic.MouseLeave += Item_MouseLeave;
+
+                flowLayoutPanelitems.Controls.Add(pic);
+            }
+        }
+
+        private void Item_MouseEnter(object sender, EventArgs e)
+        {
+            PictureBox pic = sender as PictureBox;
+
+            labelhover.Text = pic.Tag.ToString();
+
+            panelhover.Visible = true;
+            panelhover.BringToFront();
+
+            UpdateHoverPosition();
+        }
+
+        private void Item_MouseMove(object sender, MouseEventArgs e)
+        {
+            UpdateHoverPosition();
+        }
+
+        private void Item_MouseLeave(object sender, EventArgs e)
+        {
+            panelhover.Visible = false;
+        }
+
+        private void UpdateHoverPosition()
+        {
+            Point mouse = this.PointToClient(Cursor.Position);
+
+            panelhover.Location = new Point(
+                mouse.X + 15,
+                mouse.Y + 15
+            );
+        }
+
     }
 
 }

@@ -79,6 +79,11 @@
             this.panelstat2 = new System.Windows.Forms.Panel();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
             this.pictureBoxstat2 = new System.Windows.Forms.PictureBox();
+            this.labelstat2 = new System.Windows.Forms.Label();
+            this.panelitems = new System.Windows.Forms.Panel();
+            this.flowLayoutPanelitems = new System.Windows.Forms.FlowLayoutPanel();
+            this.panelhover = new System.Windows.Forms.Panel();
+            this.labelhover = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panelweaponwheel.SuspendLayout();
@@ -103,6 +108,9 @@
             this.panelstat2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxstat2)).BeginInit();
+            this.panelitems.SuspendLayout();
+            this.flowLayoutPanelitems.SuspendLayout();
+            this.panelhover.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel1
@@ -222,6 +230,7 @@
             // 
             this.panel2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.panel2.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.panel_blur_732x529;
+            this.panel2.Controls.Add(this.panelitems);
             this.panel2.Controls.Add(this.panelstat);
             this.panel2.Controls.Add(this.panelstat2);
             this.panel2.Controls.Add(this.panelweaponwheel);
@@ -728,6 +737,7 @@
             // 
             this.panelstat2.BackColor = System.Drawing.Color.Transparent;
             this.panelstat2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.panelstat2.Controls.Add(this.labelstat2);
             this.panelstat2.Controls.Add(this.pictureBoxstat2);
             this.panelstat2.Location = new System.Drawing.Point(-296, 0);
             this.panelstat2.Name = "panelstat2";
@@ -754,6 +764,57 @@
             this.pictureBoxstat2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxstat2.TabIndex = 0;
             this.pictureBoxstat2.TabStop = false;
+            // 
+            // labelstat2
+            // 
+            this.labelstat2.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.labelstat2.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.labelstat2.Location = new System.Drawing.Point(360, 9);
+            this.labelstat2.Name = "labelstat2";
+            this.labelstat2.Size = new System.Drawing.Size(179, 39);
+            this.labelstat2.TabIndex = 1;
+            this.labelstat2.Text = "Dave";
+            this.labelstat2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // panelitems
+            // 
+            this.panelitems.BackColor = System.Drawing.Color.Transparent;
+            this.panelitems.Controls.Add(this.flowLayoutPanelitems);
+            this.panelitems.Location = new System.Drawing.Point(0, 0);
+            this.panelitems.Name = "panelitems";
+            this.panelitems.Size = new System.Drawing.Size(732, 529);
+            this.panelitems.TabIndex = 5;
+            // 
+            // flowLayoutPanelitems
+            // 
+            this.flowLayoutPanelitems.AutoScroll = true;
+            this.flowLayoutPanelitems.Controls.Add(this.panelhover);
+            this.flowLayoutPanelitems.Location = new System.Drawing.Point(3, 9);
+            this.flowLayoutPanelitems.Name = "flowLayoutPanelitems";
+            this.flowLayoutPanelitems.Size = new System.Drawing.Size(721, 514);
+            this.flowLayoutPanelitems.TabIndex = 0;
+            // 
+            // panelhover
+            // 
+            this.panelhover.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.panelhover.Controls.Add(this.labelhover);
+            this.panelhover.Location = new System.Drawing.Point(3, 3);
+            this.panelhover.Name = "panelhover";
+            this.panelhover.Size = new System.Drawing.Size(180, 59);
+            this.panelhover.TabIndex = 0;
+            // 
+            // labelhover
+            // 
+            this.labelhover.BackColor = System.Drawing.Color.Transparent;
+            this.labelhover.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.labelhover.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.labelhover.Location = new System.Drawing.Point(0, 0);
+            this.labelhover.Name = "labelhover";
+            this.labelhover.Size = new System.Drawing.Size(180, 59);
+            this.labelhover.TabIndex = 0;
+            this.labelhover.Text = "valami";
+            this.labelhover.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.labelhover.Visible = false;
             // 
             // Form1
             // 
@@ -795,6 +856,9 @@
             this.panelstat2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxstat2)).EndInit();
+            this.panelitems.ResumeLayout(false);
+            this.flowLayoutPanelitems.ResumeLayout(false);
+            this.panelhover.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -850,6 +914,11 @@
         private System.Windows.Forms.PictureBox pictureBoxassultrifles;
         private System.Windows.Forms.Panel panelstat2;
         private System.Windows.Forms.PictureBox pictureBoxstat2;
+        private System.Windows.Forms.Label labelstat2;
+        private System.Windows.Forms.Panel panelitems;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanelitems;
+        private System.Windows.Forms.Panel panelhover;
+        private System.Windows.Forms.Label labelhover;
     }
 }
 
