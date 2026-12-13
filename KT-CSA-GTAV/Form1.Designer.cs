@@ -109,7 +109,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxstat2)).BeginInit();
             this.panelitems.SuspendLayout();
-            this.flowLayoutPanelitems.SuspendLayout();
             this.panelhover.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -788,7 +787,6 @@
             // flowLayoutPanelitems
             // 
             this.flowLayoutPanelitems.AutoScroll = true;
-            this.flowLayoutPanelitems.Controls.Add(this.panelhover);
             this.flowLayoutPanelitems.Location = new System.Drawing.Point(3, 9);
             this.flowLayoutPanelitems.Name = "flowLayoutPanelitems";
             this.flowLayoutPanelitems.Size = new System.Drawing.Size(721, 514);
@@ -796,25 +794,26 @@
             // 
             // panelhover
             // 
-            this.panelhover.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.panelhover.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(101)))), ((int)(((byte)(204)))));
             this.panelhover.Controls.Add(this.labelhover);
-            this.panelhover.Location = new System.Drawing.Point(3, 3);
+            this.panelhover.Location = new System.Drawing.Point(0, 0);
             this.panelhover.Name = "panelhover";
-            this.panelhover.Size = new System.Drawing.Size(180, 59);
+            this.panelhover.Size = new System.Drawing.Size(133, 71);
             this.panelhover.TabIndex = 0;
+            this.panelhover.Visible = false;
             // 
             // labelhover
             // 
             this.labelhover.BackColor = System.Drawing.Color.Transparent;
             this.labelhover.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelhover.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.labelhover.ForeColor = System.Drawing.Color.WhiteSmoke;
             this.labelhover.Location = new System.Drawing.Point(0, 0);
             this.labelhover.Name = "labelhover";
-            this.labelhover.Size = new System.Drawing.Size(180, 59);
+            this.labelhover.Size = new System.Drawing.Size(133, 71);
             this.labelhover.TabIndex = 0;
             this.labelhover.Text = "valami";
             this.labelhover.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.labelhover.Visible = false;
             // 
             // Form1
             // 
@@ -823,6 +822,7 @@
             this.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.background;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1004, 665);
+            this.Controls.Add(this.panelhover);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.axWindowsMediaPlayer1);
             this.Controls.Add(this.panel1);
@@ -857,7 +857,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxstat2)).EndInit();
             this.panelitems.ResumeLayout(false);
-            this.flowLayoutPanelitems.ResumeLayout(false);
             this.panelhover.ResumeLayout(false);
             this.ResumeLayout(false);
 

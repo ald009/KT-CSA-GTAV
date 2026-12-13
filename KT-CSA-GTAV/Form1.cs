@@ -23,6 +23,7 @@ namespace KT_CSA_GTAV
         readonly Font font1;
         readonly Font font2;
         readonly Font fontlevel;
+        readonly Font fonthover;
 
         bool nincsadat;
 
@@ -116,6 +117,7 @@ namespace KT_CSA_GTAV
             font1 = new Font(customFonts.Families[0], 20, FontStyle.Regular);
             font2 = new Font(customFonts.Families[2], 20, FontStyle.Regular);
             fontlevel = new Font(customFonts.Families[1], 70, FontStyle.Regular);
+            fonthover = new Font(customFonts.Families[1], 20, FontStyle.Regular);
 
             buttonMENU.Font = font2;
             buttonSTATS.Font = font2;
@@ -137,7 +139,7 @@ namespace KT_CSA_GTAV
             labelleftright.Font = font1;
             labelweapon.Font = font1;
 
-            labelhover.Font = font2;
+            labelhover.Font = fonthover;
 
             phrases = 1;
 
@@ -374,10 +376,13 @@ namespace KT_CSA_GTAV
             if (phrase == 4)
             {
                 panelitems.Visible = true;
+                panelhover.Visible = true;
+                
             }
             else
             {
                 panelitems.Visible = false;
+                panelhover.Visible = false;
             }
 
         }
@@ -926,12 +931,13 @@ namespace KT_CSA_GTAV
         {
             PictureBox pic = sender as PictureBox;
 
-            labelhover.Text = pic.Tag.ToString();
+            labelhover.Text = pic.Tag.ToString().Replace("_", " ").ToUpper();
 
             panelhover.Visible = true;
             panelhover.BringToFront();
 
             UpdateHoverPosition();
+            
         }
 
         private void Item_MouseMove(object sender, MouseEventArgs e)
