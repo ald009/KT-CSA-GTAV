@@ -125,6 +125,9 @@ namespace KT_CSA_GTAV
             buttonITEMS.Font = font2;
             buttonEXIT.Font = font2;
 
+            buttonMENU.BackColor = Color.FromArgb(191, 100, 140);
+
+
             labellevel.Font = fontlevel;
             labelkd.Font = font1;
             d1.Font = font1;
@@ -385,7 +388,7 @@ namespace KT_CSA_GTAV
             if (phrase == 4)
             {
                 panelitems.Visible = true;
-                panelhover.Visible = true;
+                
 
                 buttonITEMS.BackColor = Color.FromArgb(191, 100, 140);
             }
@@ -946,7 +949,9 @@ namespace KT_CSA_GTAV
             labelhover.Text = pic.Tag.ToString().Replace("_", " ").ToUpper();
 
             panelhover.Visible = true;
+            
             panelhover.BringToFront();
+            panelhover.BackColor = Color.Transparent;
 
             UpdateHoverPosition();
             
@@ -965,7 +970,6 @@ namespace KT_CSA_GTAV
         private void UpdateHoverPosition()
         {
             Point mouse = this.PointToClient(Cursor.Position);
-            panelhover.BackColor = Color.Transparent;
             panelhover.Location = new Point(
                 mouse.X + 15,
                 mouse.Y + 15
