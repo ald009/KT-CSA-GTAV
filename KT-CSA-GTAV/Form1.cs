@@ -132,6 +132,8 @@ namespace KT_CSA_GTAV
             panelweaponwheel.Location = new Point(70, 0);
             panelstat.Visible = false;
             panelstat.Location = new Point(303, 35);
+            panelstat2.Visible = false;
+            panelstat2.Location = new Point(-296, 0);
 
             nincsadat = true;
 
@@ -330,12 +332,14 @@ namespace KT_CSA_GTAV
             if (phrase == 2)
             {
                 panelstat.Visible = true;
+                panelstat2.Visible = true;
 
 
             }
             else
             {
                 panelstat.Visible = false;
+                panelstat2.Visible = false;
 
             }
 
@@ -414,6 +418,9 @@ namespace KT_CSA_GTAV
         readonly List<string> f7 = new List<string>(5) { "Normal", "Unstable", "Deranged", "Maniac", "Psychopath" };
         private void stats(int player)
         {
+
+            pictureBoxstat2.Image = Image.FromFile(Path.GetFullPath($@"..\..\..\Képek\characters\gifek\{epsteinlist[player - 1].name}kebab.gif")); //nagyon fontos hogy kebab a neve
+
             labellevel.Text = epsteinlist[player - 1].level.ToString();
             labelkd.Text = Convert.ToDouble(epsteinlist[player - 1].kd / 10.0).ToString("0.0").Replace(",", ".");
 

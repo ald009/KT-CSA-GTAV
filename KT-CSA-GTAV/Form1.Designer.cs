@@ -76,7 +76,9 @@
             this.button5 = new System.Windows.Forms.Button();
             this.button10 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
+            this.panelstat2 = new System.Windows.Forms.Panel();
             this.axWindowsMediaPlayer1 = new AxWMPLib.AxWindowsMediaPlayer();
+            this.pictureBoxstat2 = new System.Windows.Forms.PictureBox();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panelweaponwheel.SuspendLayout();
@@ -98,7 +100,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.s2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.s4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.s1)).BeginInit();
+            this.panelstat2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxstat2)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -218,8 +222,9 @@
             // 
             this.panel2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.panel2.BackgroundImage = global::KT_CSA_GTAV.Properties.Resources.panel_blur_732x529;
-            this.panel2.Controls.Add(this.panelweaponwheel);
             this.panel2.Controls.Add(this.panelstat);
+            this.panel2.Controls.Add(this.panelstat2);
+            this.panel2.Controls.Add(this.panelweaponwheel);
             this.panel2.Controls.Add(this.button13);
             this.panel2.Controls.Add(this.button12);
             this.panel2.Controls.Add(this.button9);
@@ -719,6 +724,16 @@
             this.button8.UseVisualStyleBackColor = false;
             this.button8.Click += new System.EventHandler(this.button8_Click);
             // 
+            // panelstat2
+            // 
+            this.panelstat2.BackColor = System.Drawing.Color.Transparent;
+            this.panelstat2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.panelstat2.Controls.Add(this.pictureBoxstat2);
+            this.panelstat2.Location = new System.Drawing.Point(-296, 0);
+            this.panelstat2.Name = "panelstat2";
+            this.panelstat2.Size = new System.Drawing.Size(902, 526);
+            this.panelstat2.TabIndex = 16;
+            // 
             // axWindowsMediaPlayer1
             // 
             this.axWindowsMediaPlayer1.Enabled = true;
@@ -729,6 +744,16 @@
             this.axWindowsMediaPlayer1.TabIndex = 1;
             this.axWindowsMediaPlayer1.Visible = false;
             this.axWindowsMediaPlayer1.ClickEvent += new AxWMPLib._WMPOCXEvents_ClickEventHandler(this.axWindowsMediaPlayer1_ClickEvent);
+            // 
+            // pictureBoxstat2
+            // 
+            this.pictureBoxstat2.Image = global::KT_CSA_GTAV.Properties.Resources.davegiffff;
+            this.pictureBoxstat2.Location = new System.Drawing.Point(0, 0);
+            this.pictureBoxstat2.Name = "pictureBoxstat2";
+            this.pictureBoxstat2.Size = new System.Drawing.Size(902, 526);
+            this.pictureBoxstat2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxstat2.TabIndex = 0;
+            this.pictureBoxstat2.TabStop = false;
             // 
             // Form1
             // 
@@ -767,7 +792,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.s2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.s4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.s1)).EndInit();
+            this.panelstat2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayer1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxstat2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -821,6 +848,8 @@
         private System.Windows.Forms.PictureBox pictureBoxshotguns;
         private System.Windows.Forms.PictureBox pictureBoxsniperrifles;
         private System.Windows.Forms.PictureBox pictureBoxassultrifles;
+        private System.Windows.Forms.Panel panelstat2;
+        private System.Windows.Forms.PictureBox pictureBoxstat2;
     }
 }
 

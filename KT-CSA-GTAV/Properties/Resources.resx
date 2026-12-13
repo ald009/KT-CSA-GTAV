@@ -187,8 +187,8 @@
   <data name="Üres, áttetsző fegyverválasztó kerék" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Üres, áttetsző fegyverválasztó kerék.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="dave" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\dave.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="davegiffff" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Dave.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="wheel" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\wheel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -204,8 +204,5 @@
   </data>
   <data name="simeon_gta_v_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\simeon_gta_v_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Dave" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Dave.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
