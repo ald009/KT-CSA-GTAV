@@ -117,7 +117,7 @@ namespace KT_CSA_GTAV
             font1 = new Font(customFonts.Families[0], 20, FontStyle.Regular);
             font2 = new Font(customFonts.Families[2], 20, FontStyle.Regular);
             fontlevel = new Font(customFonts.Families[1], 70, FontStyle.Regular);
-            fonthover = new Font(customFonts.Families[1], 20, FontStyle.Regular);
+            fonthover = new Font(customFonts.Families[1], 25, FontStyle.Regular);
 
             buttonMENU.Font = font2;
             buttonSTATS.Font = font2;
@@ -271,7 +271,7 @@ namespace KT_CSA_GTAV
                 feltoltes();
             }
 
-            if (player > 0)
+            if (player > 0 && phrases != 2)
             {
                 phrases = 2;
                 megjelenites(phrases);
@@ -291,7 +291,7 @@ namespace KT_CSA_GTAV
                 feltoltes();
             }
 
-            if (player > 0)
+            if (player > 0 && phrases != 3)
             {
                 phrases = 3;
                 megjelenites(phrases);
@@ -310,7 +310,7 @@ namespace KT_CSA_GTAV
                 feltoltes();
             }
 
-            if (player > 0)
+            if (player > 0 && phrases != 4)
             {
                 phrases = 4;
                 megjelenites(phrases);
@@ -336,6 +336,8 @@ namespace KT_CSA_GTAV
                 button12.Visible = true;
                 button13.Visible = true;
 
+                buttonMENU.BackColor = Color.FromArgb(191, 100, 140);
+
             }
             else
             {
@@ -347,6 +349,8 @@ namespace KT_CSA_GTAV
                 button9.Visible = false;
                 button12.Visible = false;
                 button13.Visible = false;
+
+                buttonMENU.BackColor = Color.FromArgb(191, 100, 100);
             }
 
             if (phrase == 2)
@@ -354,35 +358,43 @@ namespace KT_CSA_GTAV
                 panelstat.Visible = true;
                 panelstat2.Visible = true;
 
-
+                buttonSTATS.BackColor = Color.FromArgb(191, 100, 140);
             }
             else
             {
                 panelstat.Visible = false;
                 panelstat2.Visible = false;
 
+                buttonSTATS.BackColor = Color.FromArgb(191, 100, 100);
             }
 
             if (phrase == 3)
             {
                 panelweaponwheel.Visible = true;
 
+                buttonWEAPONS.BackColor = Color.FromArgb(191, 100, 140);
+
             }
             else
             {
                 panelweaponwheel.Visible = false;
+
+                buttonWEAPONS.BackColor = Color.FromArgb(191, 100, 100);
             }
 
             if (phrase == 4)
             {
                 panelitems.Visible = true;
                 panelhover.Visible = true;
-                
+
+                buttonITEMS.BackColor = Color.FromArgb(191, 100, 140);
             }
             else
             {
                 panelitems.Visible = false;
                 panelhover.Visible = false;
+
+                buttonITEMS.BackColor = Color.FromArgb(191, 100, 100);
             }
 
         }
@@ -953,7 +965,7 @@ namespace KT_CSA_GTAV
         private void UpdateHoverPosition()
         {
             Point mouse = this.PointToClient(Cursor.Position);
-
+            panelhover.BackColor = Color.Transparent;
             panelhover.Location = new Point(
                 mouse.X + 15,
                 mouse.Y + 15

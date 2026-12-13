@@ -794,11 +794,11 @@
             // 
             // panelhover
             // 
-            this.panelhover.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(159)))), ((int)(((byte)(101)))), ((int)(((byte)(204)))));
+            this.panelhover.BackColor = System.Drawing.Color.Transparent;
             this.panelhover.Controls.Add(this.labelhover);
             this.panelhover.Location = new System.Drawing.Point(0, 0);
             this.panelhover.Name = "panelhover";
-            this.panelhover.Size = new System.Drawing.Size(133, 71);
+            this.panelhover.Size = new System.Drawing.Size(144, 80);
             this.panelhover.TabIndex = 0;
             this.panelhover.Visible = false;
             // 
@@ -807,10 +807,10 @@
             this.labelhover.BackColor = System.Drawing.Color.Transparent;
             this.labelhover.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelhover.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.labelhover.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.labelhover.ForeColor = System.Drawing.Color.SpringGreen;
             this.labelhover.Location = new System.Drawing.Point(0, 0);
             this.labelhover.Name = "labelhover";
-            this.labelhover.Size = new System.Drawing.Size(133, 71);
+            this.labelhover.Size = new System.Drawing.Size(144, 80);
             this.labelhover.TabIndex = 0;
             this.labelhover.Text = "valami";
             this.labelhover.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
